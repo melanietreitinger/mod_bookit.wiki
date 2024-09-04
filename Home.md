@@ -1,6 +1,6 @@
-# Welcome to the **mod_bookit** wiki!
+# Welcome to the **BookIt (mod_bookit)** wiki!
 
-**mod_bookit** is a Moodle plugin to facilitate the booking process of certain resources.
+**BookIt (mod_bookit)** is a Moodle plugin to facilitate the booking process of certain resources.
 The bookable resources and plugin settings can be specified by the administrators.
 The plugin provides a default bookable resource and default settings after installation, so that it can be tested right from the start.
 The bookable resources are at least situated in time (they always have a date and timeslot) and often are situated in space as well (e.g. in a specific room).
