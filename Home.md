@@ -1,0 +1,36 @@
+# Welcome to the **mod_bookit** wiki!
+
+**mod_bookit** is a Moodle plugin to facilitate the booking process of certain resources.
+The bookable resources and plugin settings can be specified by the administrators.
+The plugin provides a default bookable resource and default settings after installation, so that it can be tested right from the start.
+The bookable resources are at least situated in time (they always have a date and timeslot) and often are situated in space as well (e.g. in a specific room).
+
+The main use case, which we as creators had in mind, is the booking of digital exams on campus in higher education institutions.
+Examples for other possible usecases are: Booking requests for equipment rental (i.e. laptops or cameras for students), booking requests for limited software licenses, booking requests for rooms with special equipment (i.e. self-recording studio for digital lectures and learning videos) etc.
+
+Setup of the plugin:
+1. Install the plugin.
+2. Create a course.
+3. Enrol at least one trainer and at least one student in the course.
+4. Create a new activity "BookIt" in this course.
+5. Test the booking process with the default resource with the default settings OR configure the plugin settings and customize your own bookable resource(s) and test the booking process.
+
+How to test the plugin:
+1. After the setup of the plugin, login as a user, who is enrolled in the course as a student.
+2. Open the "BookIt" activity.
+3. Either click on the button "request a booking" or click in the calendar to open the booking request form.
+4. In the booking request form, fill in the required data and click "Send booking request". To close the booking request form and cancel without saving, click on "Cancel without saving".
+5. You will receive an automatic confirmation of receipt via e-mail, when the data was successfully sent.
+6. Login as a user, who is enrolled in the course as a trainer. 
+7. Open the "BookIt" activity.
+8. You can see all booking requests and their status in the customized calendar view.
+9. You can accept/ decline/ edit booking requests and the attached checklists for each booking request.
+10. Once a booking request has been accepted, a calendar event will be created based on the data entered in the booking request form and additional notes/ comments/ entries in data fields made by the trainer(s).
+11. The person, who has requested the booking, will be notified, once their booking request was accepted or declined by a trainer. 
+
+The plugin consists of:
+* an administration interface to configure bookable resources and the booking request form
+* custom calendar views specific to the user's role in the course (all people, who shall be able to request bookings, will be enrolled in the course as students + all people, who shall be able to manage bookings, will be enrolled in the course as trainers)
+* an optional configurable checklist to attach to bookable resources/ calendar events
+
+
