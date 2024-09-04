@@ -34,7 +34,8 @@ The bookable items or services are at least situated in time (they always have a
 11. The person, who has requested the booking, will be notified, once their booking request was accepted or declined by a trainer. 
 
 ## The plugin consists of:
-* an administration interface to configure bookable resources and the booking request form
+* an administration interface to configure bookable items or services (= bookable resources)
+* the booking request form
 * custom calendar views specific to the user's role in the course (all people, who shall be able to request bookings, will be enrolled in the course as students + all people, who shall be able to manage bookings, will be enrolled in the course as trainers)
 * an optional configurable checklist to attach to bookable resources/ calendar events
 
