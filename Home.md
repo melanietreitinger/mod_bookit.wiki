@@ -1,9 +1,9 @@
 # Welcome to the **BookIt (mod_bookit)** wiki!
 
-**BookIt (mod_bookit)** is a Moodle plugin to facilitate the booking process of certain resources.
-The bookable resources and plugin settings can be specified by the administrators.
-The plugin provides a default bookable resource and default settings after installation, so that it can be tested right from the start.
-The bookable resources are at least situated in time (they always have a date and timeslot) and often are situated in space as well (e.g. in a specific room).
+**BookIt (mod_bookit)** is a Moodle plugin to facilitate the booking process of certain services or items.
+The bookable services or items and the plugin settings can be specified by the administrators.
+The plugin provides default bookable services and default settings after installation, so that it can be tested right from the start.
+The bookable items or services are at least situated in time (they always have a date and timeslot) and often are situated in space as well (e.g. in a specific room).
 
 The main use case, which we as creators had in mind, is the booking of digital exams on campus in higher education institutions.
 Examples for other possible usecases are: Booking requests for equipment rental (i.e. laptops or cameras for students), booking requests for limited software licenses, booking requests for rooms with special equipment (i.e. self-recording studio for digital lectures and learning videos) etc.
@@ -11,9 +11,11 @@ Examples for other possible usecases are: Booking requests for equipment rental 
 ## Setup of the plugin:
 1. Install the plugin.
 2. Create a course.
-3. Enrol at least one trainer and at least one student in the course.
-4. Create a new activity "BookIt" in this course.
-5. Test the booking process with the default resource with the default settings OR configure the plugin settings and customize your own bookable resource(s) and test the booking process.
+3. Create a new activity "BookIt" in this course.
+
+## Preparations for testing/ using the plugin: ##
+1. Enrol at least one trainer and at least one student in the course that contains the activity "BookIt".
+2. Test the booking process with the default bookable service with the default settings OR configure the plugin settings and customize your own bookable items or services and then test the booking process as described below.
 
 ## How to test the plugin:
 1. After the setup of the plugin, login as a user, who is enrolled in the course as a student.
