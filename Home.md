@@ -8,14 +8,14 @@ The bookable resources are at least situated in time (they always have a date an
 The main use case, which we as creators had in mind, is the booking of digital exams on campus in higher education institutions.
 Examples for other possible usecases are: Booking requests for equipment rental (i.e. laptops or cameras for students), booking requests for limited software licenses, booking requests for rooms with special equipment (i.e. self-recording studio for digital lectures and learning videos) etc.
 
-Setup of the plugin:
+## Setup of the plugin:
 1. Install the plugin.
 2. Create a course.
 3. Enrol at least one trainer and at least one student in the course.
 4. Create a new activity "BookIt" in this course.
 5. Test the booking process with the default resource with the default settings OR configure the plugin settings and customize your own bookable resource(s) and test the booking process.
 
-How to test the plugin:
+## How to test the plugin:
 1. After the setup of the plugin, login as a user, who is enrolled in the course as a student.
 2. Open the "BookIt" activity.
 3. Either click on the button "request a booking" or click in the calendar to open the booking request form.
@@ -28,12 +28,12 @@ How to test the plugin:
 10. Once a booking request has been accepted, a calendar event will be created based on the data entered in the booking request form and additional notes/ comments/ entries in data fields made by the trainer(s).
 11. The person, who has requested the booking, will be notified, once their booking request was accepted or declined by a trainer. 
 
-The plugin consists of:
+## The plugin consists of:
 * an administration interface to configure bookable resources and the booking request form
 * custom calendar views specific to the user's role in the course (all people, who shall be able to request bookings, will be enrolled in the course as students + all people, who shall be able to manage bookings, will be enrolled in the course as trainers)
 * an optional configurable checklist to attach to bookable resources/ calendar events
 
-## License ##
+## License: ##
 
 2024 Melanie Treitinger, Ruhr-Universität Bochum <melanie.treitinger@ruhr-uni-bochum.de>
 
