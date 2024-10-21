@@ -7,7 +7,11 @@ The editorial team discusses and processes new issues and maintains the BookIT P
   - [Improvements](https://github.com/users/melanietreitinger/projects/1/views/2)
   - [Plugin part](https://github.com/users/melanietreitinger/projects/1/views/4)
   - _What other views do we need?_
-* [Templates](https://github.com/melanietreitinger/mod_bookit/tree/master/.github/ISSUE_TEMPLATE) are available for [new Issues](https://github.com/melanietreitinger/mod_bookit/issues/new/choose) (check and update).
+* [Issue Templates](https://github.com/melanietreitinger/mod_bookit/tree/master/.github/ISSUE_TEMPLATE) are available for [new Issues](https://github.com/melanietreitinger/mod_bookit/issues/new/choose) (check and update).
+* [Edit Labels | Overview of labels](https://github.com/melanietreitinger/mod_bookit/labels)
+
+
+
 * ToDos for new pull requests: 
   - _... ?_
 
