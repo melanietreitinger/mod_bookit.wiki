@@ -2,6 +2,8 @@
 2. Team Editorial
    - [New issues](https://github.com/melanietreitinger/mod_bookit/wiki/Creating-a-new-issue)
 3. Team Testing
+   - Create new test instance
+   - [Testing Guidline](https://github.com/melanietreitinger/mod_bookit/wiki/Test-guidelines)
 4. Team Documentation
 5. Team peer review and integration
 6. Team Development
