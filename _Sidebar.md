@@ -5,3 +5,6 @@
 4. Team Documentation
 5. Team peer review and integration
 6. Team Development
+
+Updates
+   - [Handling incoming pull-requests](https://github.com/melanietreitinger/mod_bookit/wiki/internal-workflow-for-handling-incoming-pull-requests)
