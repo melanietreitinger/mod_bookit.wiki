@@ -4,10 +4,11 @@
 3. Team Testing
    - Create new test instance
    - [Testing Guidline](https://github.com/melanietreitinger/mod_bookit/wiki/Test-guidelines)
-4. Team Documentation
+4. [Team Documentation](https://github.com/melanietreitinger/mod_bookit/wiki/Team-Documentation)
+   - [Standard translations](https://github.com/melanietreitinger/mod_bookit/wiki/Standard-translations)
 5. Team peer review and integration
 6. Team Development
 
-Docs & Updates
+Other Docs & Updates
   - [German Translations](https://github.com/melanietreitinger/mod_bookit/wiki/German-Translations)
   - [Handling incoming pull-requests](https://github.com/melanietreitinger/mod_bookit/wiki/internal-workflow-for-handling-incoming-pull-requests)
