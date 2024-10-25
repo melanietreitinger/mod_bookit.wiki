@@ -20,3 +20,4 @@ The editorial team discusses and processes new issues and maintains the BookIT P
 
 Deutschsprachige Hilfelinks:
 * [Grundlegende Schreib- und Formatierungssyntax](https://docs.github.com/de/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
+* [Issues](https://docs.github.com/de/issues)
