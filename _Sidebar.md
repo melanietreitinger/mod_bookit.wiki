@@ -12,4 +12,4 @@
 **Other Docs, Updates, cross-teams**
   - [German Translations](https://github.com/melanietreitinger/mod_bookit/wiki/German-Translations)
   - [Handling incoming pull-requests](https://github.com/melanietreitinger/mod_bookit/wiki/internal-workflow-for-handling-incoming-pull-requests)
-  - [Roles andcapabilities](https://github.com/melanietreitinger/mod_bookit/wiki/Roles-and-capabilities)
+  - [Roles and capabilities](https://github.com/melanietreitinger/mod_bookit/wiki/Roles-and-capabilities)
