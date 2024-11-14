@@ -13,4 +13,6 @@
 > [!CAUTION]
 >!! Edit here to continue this table!!
 
-Question: Do these roles all have to be created manually? Here: https://moodle4.visioex.de/admin/roles/manage.php they have now all been created on the basis of the "Authenticate user" role and assigned the above rights.
+
+see here: https://moodle4.visioex.de/admin/roles/manage.php
+Roles as xml-file Status 14.11.2024
