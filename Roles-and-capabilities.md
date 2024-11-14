@@ -2,7 +2,10 @@
 
 | Implemented in access.php | Capability | Role Service team | Role Booking person | Role Examiner | Role Support on site | Role Observers |
 | -------- | -------- |-------- |-------- |-------- |-------- |-------- |
-| ✅ | viewalldetailsofevent | X | (own events) | (assigned events) |  - | - |
+| ... | context type of role | course, activity | course, activity | course, activity | course, activity | course, activity |
+| ✅ | viewalldetailsofevent | X | (own events) | (assigned events) | - | - |
+| ... | view | X | X | X | X | X |
+| ... | addinstance | X | - | - | - | - |
 | ✅ | addevent | X | X | X | - | - |
 | ✅ | editevent | X | - | - | - | - |
 | ✅ | editinternal| X | - | - | - | - |
@@ -14,5 +17,6 @@
 >!! Edit here to continue this table!!
 
 
-see here: https://moodle4.visioex.de/admin/roles/manage.php
-Roles as xml-file Status 14.11.2024
+> [!TIP]
+> see here: https://moodle4.visioex.de/admin/roles/manage.php
+> Roles as xml-file Status 14.11.2024
