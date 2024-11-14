@@ -18,5 +18,5 @@
 
 
 > [!TIP]
-> see here: https://moodle4.visioex.de/admin/roles/manage.php
-> Roles as xml-file Status 14.11.2024
+> Roles as xml-files: https://ruhr-uni-bochum.sciebo.de/s/saeOOIUR5SJH7lo?path=%2FRollen%20zum%20Upload
+> like here: https://moodle4.visioex.de/admin/roles/manage.php
