@@ -3,14 +3,15 @@
 | Implemented in access.php | Capability | Role Service team | Role Booking person | Role Examiner | Role Support on site | Role Observers |
 | -------- | -------- |-------- |-------- |-------- |-------- |-------- |
 | ... | context type of role | course, activity | course, activity | course, activity | course, activity | course, activity |
-| ✅ | viewalldetailsofevent | X | (own events) | (assigned events) | - | - |
-| ... | view | X | X | X | X | X |
-| ... | addinstance | X | - | - | - | - |
-| ✅ | addevent | X | X | X | - | - |
+| ✅ | addevent | **X** | **X** | **X** | - | - |
+| ✅ | addinstance | X | - | - | - | - |
+| ✅ | addresource | X | - | - | - | - |
 | ✅ | editevent | X | - | - | - | - |
 | ✅ | editinternal| X | - | - | - | - |
-| ✅ | addresource | X | - | - | - | - |
 | ✅ | editresource | X | - | - | - | - |  
+| ✅ | view (instance) | X | X | X | X | X |
+| ✅ | viewalldetailsofevent | X | - | - | - | - |
+| ✅ | viewalldetailsofownevent | **X** | **X** (own events) | **X** (assigned events) | - | - |
 
 
 > [!CAUTION]
