@@ -11,8 +11,9 @@
 | ✅ | editresource | X | - | - | - | - |  
 | ✅ | view (instance) | X | X | X | X | X |
 | ✅ | viewalldetailsofevent | X | - | - | - | - |
-| ✅ | viewalldetailsofownevent | **X** | **X** (own events) | **X** (assigned events) | - | - |
-
+| ✅ | viewalldetailsofownevent | - | **X** (own events) | **X** (assigned events) | - | - |
+| (Moodle) | moodle/course:enrolreview| X | X | X | - | - |
+| (Moodle) | moodle/user:viewdetails| X | X | X | - | - |
 
 > [!CAUTION]
 >!! Edit here to continue this table!!
