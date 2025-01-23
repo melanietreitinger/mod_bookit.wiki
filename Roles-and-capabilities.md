@@ -34,14 +34,3 @@ For each role in the left column, select which roles that they can view, search 
 | Role Examiner | X | X | - | X | - |
 | Role Supportonsite | X | X | X | - | - |
 | Role Observer | X | - | X | - | - |
-
-## Role views
-For each role in the left column, select which roles that they can view, search and filter by.
-
-| | Role Serviceteam | Role Bookingperson | Role Examiner | Role Supportonsite | Role Observer |
-| ----- | ----- | ----- | ----- | ----- |----- |
-| Role Serviceteam | X | X | X | X | X |
-| Role Bookingperson | X | - | X | X | - |
-| Role Examiner | X | X | - | X | - |
-| Role Supportonsite | X | X | X | - | - |
-| Role Observer | X | - | X | - | - |
