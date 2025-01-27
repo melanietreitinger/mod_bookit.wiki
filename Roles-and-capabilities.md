@@ -31,8 +31,8 @@ For each role in the left column, select which roles that they can view, search 
 | ----- | ----- | ----- | ----- | ----- |----- |
 | Role Serviceteam | X | X | X | X | X |
 | Role Bookingperson | X | - | X | X | - |
-| Role Examiner | X | X | - | X | - |
-| Role Supportonsite | X | X | X | - | - |
+| Role Examiner | X | - | - | X | - |
+| Role Supportonsite | X | - | X | - | - |
 | Role Observer | X | - | X | - | - |
 
 
