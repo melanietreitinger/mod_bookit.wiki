@@ -34,3 +34,11 @@ For each role in the left column, select which roles that they can view, search 
 | Role Examiner | X | X | - | X | - |
 | Role Supportonsite | X | X | X | - | - |
 | Role Observer | X | - | X | - | - |
+
+
+***
+> How to display the role names in the participants list:
+> 1. Set the capability 'moodle/role:assign' for the role in question.
+> 2. Set the appropriate checkbox in the "Allow role to view" matrix.
+> 
+> Note: Setting the capability 'moodle/role:assign' does not mean that someone with this role can actually assign roles - that needs the proper checkbox in the matrix "Allow role assignments"!
