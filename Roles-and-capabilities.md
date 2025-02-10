@@ -10,7 +10,7 @@
 | ✅ | editresource | X | - | - | - | - |  
 | ✅ | view (instance) | X | X | X | X | X |
 | ✅ | viewalldetailsofevent | X | - | - | - | - |
-| ✅ | viewalldetailsofownevent | - | **X** (own events) | **X** (assigned events) | - | - |
+| ✅ | viewalldetailsofownevent | - | **X** (own events) | **X** (assigned events) |  **X** (assigned events) | - |
 | (Moodle) <br>-> select examiners in events form | moodle/course:enrolreview| X | X | X | - | - |
 | (Moodle) <br>-> view role names in participants list |moodle/role:assign| X | X | X | X | X |
 | (Moodle) <br>-> select examiners in events form | moodle/user:viewdetails| X | X | X | - | - |
