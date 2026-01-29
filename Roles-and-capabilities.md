@@ -1,4 +1,8 @@
 ## Capabilities
+> [!NOTE]
+> The Role "Administrator" needs no specific capabilities assigned, this is done by Moodle anyway.
+
+
 | BookIt | Capability | Role Serviceteam | Role Bookingperson | Role Examiner | Role Supportonsite | Role Observer |
 | -------- | -------- |-------- |-------- |-------- |-------- |-------- |
 | ... | context type of role | course, activity | course, activity | course, activity | course, activity | course, activity |
@@ -20,9 +24,6 @@
 | Select examiners in events form | moodle/course:enrolreview| X | X | X | - | - |
 | View role names in participants list |moodle/role:assign| X | X | X | X | X |
 | Select examiners in events form | moodle/user:viewdetails| X | X | X | - | - |
-
-> [!NOTE]
-> The Role "Administrator" needs no specific capabilities assigned, this is done by Moodle anyway.
 
 ## Role views
 For each role in the left column, select which roles that they can view, search and filter by.
