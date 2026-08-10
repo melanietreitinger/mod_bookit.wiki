@@ -13,9 +13,11 @@
 | Manage the master checklist | mod/bookit:managemasterchecklist | ✅ | - | - | - | - |
 | View the BookIt activity | mod/bookit:view | ✅ | ✅ | ✅ | ✅ | ✅ |
 | View all details of an event | mod/bookit:viewalldetailsofevent | ✅ | - | - | - | - |
-| View all details of my own events | mod/bookit:viewalldetailsofownevent | ✅ | ✅ (own events) | ✅ (assigned events) |  ✅ (assigned events) | - |
+| View all details of my own events | mod/bookit:viewalldetailsofownevent | ✅ | ✅ *) | ✅ *) |  ✅ *) | - |
 | View my own event overview | mod/bookit:viewownoverview | ✅ | ✅ | ✅ | ✅ | - |
 | Restricted view for observers | mod/bookit:viewrestrictedobserver | - | - | - | - | ✅ |
+
+*) "own event" = events this user created or is assigned to as examiner or support person.
 
 Default Moodle Capabilities needed for BookIt roles:
 
