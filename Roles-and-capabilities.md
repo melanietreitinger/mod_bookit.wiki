@@ -16,7 +16,7 @@
 | View all details of an event | mod/bookit:viewalldetailsofevent | ✅ | - | - | - | - |
 | View all details of my own events | mod/bookit:viewalldetailsofownevent | ✅ | ✅ (own events) | ✅ (assigned events) |  ✅ (assigned events) | - |
 | View my own event overview | mod/bookit:viewownoverview | ✅ | ✅ | ✅ | ✅ | - |
-| Restricted view for observers | mod/bookit:viewrestrictedobserver | ✅ | ✅ | ✅ | ✅ | - |
+| Restricted view for observers | mod/bookit:viewrestrictedobserver | - | - | - | - | ✅ |
 
 Default Moodle Capabilities needed for BookIt roles:
 
