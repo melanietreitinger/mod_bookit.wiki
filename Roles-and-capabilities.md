@@ -36,7 +36,12 @@ Default Moodle Capabilities needed for BookIt roles:
 > 
 > Note: Setting the capability 'moodle/role:assign' does not mean that someone with this role can actually assign roles - that needs the proper checkbox in the matrix "Allow role assignments"!
 
-For each role in the left column, select which roles that they can view, search and filter by.
+* Service Team: can view all role assigments.
+* Booking Person / Examiner: can view "Service Team" and "Support on site" roles - _do they need to see "examiners" as well_?
+* Support on Site: can view all role assignments except "Observer".
+* Observer: can view only "Service Team" role assignment.
+
+"For each role in the left column, select which roles that they can view, search and filter by."
 
 | Who / can see what | Role Service Team | Role Booking Person | Role Examiner | Role Support on Site | Role Observer |
 | ----- | ----- | ----- | ----- | ----- |----- |
@@ -44,5 +49,5 @@ For each role in the left column, select which roles that they can view, search 
 | Role Booking Person | ✅ | - | - | ✅ | - |
 | Role Examiner | ✅ | - | - | ✅ | - |
 | Role Support on Site | ✅ | ✅ | ✅ | ✅ | - |
-| Role Observer | - | - | - | - | - |
+| Role Observer | ✅ | - | - | - | - |
 
