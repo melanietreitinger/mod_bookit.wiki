@@ -43,6 +43,6 @@ For each role in the left column, select which roles that they can view, search 
 | Role Service Team | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Role Booking Person | ✅ | - | - | ✅ | - |
 | Role Examiner | ✅ | - | - | ✅ | - |
-| Role Support on Site | ✅ | - | ✅ | - | - |
-| Role Observer | ✅ | - | ✅ | - | - |
+| Role Support on Site | ✅ | ✅ | ✅ | ✅ | - |
+| Role Observer | - | - | - | - | - |
 
