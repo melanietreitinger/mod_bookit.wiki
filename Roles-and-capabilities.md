@@ -8,7 +8,6 @@
 | Add an instance of this plugin to a course | mod/bookit:addinstance | ✅ | - | - | - | - |
 | Edit an event | mod/bookit:editevent | ✅ | - | - | - | - |
 | Edit internal fields of an event | mod/bookit:editinternal| ✅ | - | - | - | - |
-| Edit a resource | mod/bookit:editresource | ✅ | - | - | - | - |  
 | Filter the events in the calendar | mod/bookit:filterstatus | ✅ | - | - | - | - |
 | Manage the plugin settings | mod/bookit:managebasics | ✅ | - | - | - | - |
 | Manage the master checklist | mod/bookit:managemasterchecklist | ✅ | - | - | - | - |
