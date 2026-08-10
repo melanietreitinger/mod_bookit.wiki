@@ -2,22 +2,21 @@
 > [!NOTE]
 > The Role "Administrator" needs no specific capabilities assigned, this is done by Moodle anyway.
 
-Context of role is always: course, activity
-
 | BookIt | Capability | Role Service Team | Role Booking Person | Role Examiner | Role Support on Site | Role Observer |
 | -------- | -------- |-------- |-------- |-------- |-------- |-------- |
 | Add a new event | mod/bookit:addevent | ✅ | ✅ | ✅ | - | - |
 | Add an instance of this plugin to a course | mod/bookit:addinstance | ✅ | - | - | - | - |
-| Add a resource to BookIt | mod/bookit:addresource | ✅ | - | - | - | - |
 | Edit an event | mod/bookit:editevent | ✅ | - | - | - | - |
 | Edit internal fields of an event | mod/bookit:editinternal| ✅ | - | - | - | - |
 | Edit a resource | mod/bookit:editresource | ✅ | - | - | - | - |  
 | Filter the events in the calendar | mod/bookit:filterstatus | ✅ | - | - | - | - |
+| Manage the plugin settings | mod/bookit:managebasics | ✅ | - | - | - | - |
 | Manage the master checklist | mod/bookit:managemasterchecklist | ✅ | - | - | - | - |
-| View the BookIt activity | mod/bookit:view (instance) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| View the BookIt activity | mod/bookit:view | ✅ | ✅ | ✅ | ✅ | ✅ |
 | View all details of an event | mod/bookit:viewalldetailsofevent | ✅ | - | - | - | - |
 | View all details of my own events | mod/bookit:viewalldetailsofownevent | ✅ | ✅ (own events) | ✅ (assigned events) |  ✅ (assigned events) | - |
 | View my own event overview | mod/bookit:viewownoverview | ✅ | ✅ | ✅ | ✅ | - |
+| Restricted view for observers | mod/bookit:viewrestrictedobserver | ✅ | ✅ | ✅ | ✅ | - |
 
 Default Moodle Capabilities needed for BookIt roles:
 
