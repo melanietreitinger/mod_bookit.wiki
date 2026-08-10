@@ -2,10 +2,10 @@
 > [!NOTE]
 > The Role "Administrator" needs no specific capabilities assigned, this is done by Moodle anyway.
 
+Context of role is always: course, activity
 
 | BookIt | Capability | Role Serviceteam | Role Bookingperson | Role Examiner | Role Supportonsite | Role Observer |
 | -------- | -------- |-------- |-------- |-------- |-------- |-------- |
-| ... | context type of role | course, activity | course, activity | course, activity | course, activity | course, activity |
 | Add a new event | addevent | **X** | **X** | **X** | - | - |
 | Add an instance of this plugin to a course | addinstance | X | - | - | - | - |
 | Add a resource to BookIt | addresource | X | - | - | - | - |
@@ -26,6 +26,14 @@
 | Select examiners in events form | moodle/user:viewdetails| X | X | X | - | - |
 
 ## Role views
+
+> [!NOTE]
+> How to display the role names in the participants list:
+> 1. Set the capability 'moodle/role:assign' for the role in question.
+> 2. Set the appropriate checkbox in the "Allow role to view" matrix.
+> 
+> Note: Setting the capability 'moodle/role:assign' does not mean that someone with this role can actually assign roles - that needs the proper checkbox in the matrix "Allow role assignments"!
+
 For each role in the left column, select which roles that they can view, search and filter by.
 
 | Who / can see what | Role Serviceteam | Role Bookingperson | Role Examiner | Role Supportonsite | Role Observer |
@@ -36,10 +44,3 @@ For each role in the left column, select which roles that they can view, search 
 | Role Supportonsite | X | - | X | - | - |
 | Role Observer | X | - | X | - | - |
 
-
-***
-> How to display the role names in the participants list:
-> 1. Set the capability 'moodle/role:assign' for the role in question.
-> 2. Set the appropriate checkbox in the "Allow role to view" matrix.
-> 
-> Note: Setting the capability 'moodle/role:assign' does not mean that someone with this role can actually assign roles - that needs the proper checkbox in the matrix "Allow role assignments"!
