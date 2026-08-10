@@ -4,22 +4,24 @@
 
 Context of role is always: course, activity
 
-| BookIt | Capability | Role Serviceteam | Role Bookingperson | Role Examiner | Role Supportonsite | Role Observer |
+| BookIt | Capability | Role Service Team | Role Booking Person | Role Examiner | Role Support on Site | Role Observer |
 | -------- | -------- |-------- |-------- |-------- |-------- |-------- |
-| Add a new event | addevent | **X** | **X** | **X** | - | - |
-| Add an instance of this plugin to a course | addinstance | X | - | - | - | - |
-| Add a resource to BookIt | addresource | X | - | - | - | - |
-| Edit an event | editevent | X | - | - | - | - |
-| Edit internal fields of an event | editinternal| X | - | - | - | - |
-| Edit a resource | editresource | X | - | - | - | - |  
-| Filter the events in the calendar | filterstatus | X | - | - | - | - |
-| Manage the master checklist | managemasterchecklist | X | - | - | - | - |
-| View the BookIt activity | view (instance) | X | X | X | X | X |
-| View all details of an event | viewalldetailsofevent | X | - | - | - | - |
-| View all details of my own events | viewalldetailsofownevent | X | **X** (own events) | **X** (assigned events) |  **X** (assigned events) | - |
-| View my own event overview | viewownoverview | X | X | X | X | - |
+| Add a new event | mod/bookit:addevent | ✅ | **X** | **X** | - | - |
+| Add an instance of this plugin to a course | mod/bookit:addinstance | X | - | - | - | - |
+| Add a resource to BookIt | mod/bookit:addresource | X | - | - | - | - |
+| Edit an event | mod/bookit:editevent | X | - | - | - | - |
+| Edit internal fields of an event | mod/bookit:editinternal| X | - | - | - | - |
+| Edit a resource | mod/bookit:editresource | X | - | - | - | - |  
+| Filter the events in the calendar | mod/bookit:filterstatus | X | - | - | - | - |
+| Manage the master checklist | mod/bookit:managemasterchecklist | X | - | - | - | - |
+| View the BookIt activity | mod/bookit:view (instance) | X | X | X | X | X |
+| View all details of an event | mod/bookit:viewalldetailsofevent | X | - | - | - | - |
+| View all details of my own events | mod/bookit:viewalldetailsofownevent | X | **X** (own events) | **X** (assigned events) |  **X** (assigned events) | - |
+| View my own event overview | mod/bookit:viewownoverview | X | X | X | X | - |
 
-| Moodle | Capability | Role Serviceteam | Role Bookingperson | Role Examiner | Role Supportonsite | Role Observer |
+Default Moodle Capabilities needed for BookIt roles:
+
+| Purpose | Capability | Role Service Team | Role Booking Person | Role Examiner | Role Support on Site | Role Observer |
 | -------- | -------- |-------- |-------- |-------- |-------- |-------- |
 | Select examiners in events form | moodle/course:enrolreview| X | X | X | - | - |
 | View role names in participants list |moodle/role:assign| X | X | X | X | X |
@@ -36,7 +38,7 @@ Context of role is always: course, activity
 
 For each role in the left column, select which roles that they can view, search and filter by.
 
-| Who / can see what | Role Serviceteam | Role Bookingperson | Role Examiner | Role Supportonsite | Role Observer |
+| Who / can see what | Role Service Team | Role Booking Person | Role Examiner | Role Support on Site | Role Observer |
 | ----- | ----- | ----- | ----- | ----- |----- |
 | Role Serviceteam | X | X | X | X | X |
 | Role Bookingperson | X | - | - | X | - |
