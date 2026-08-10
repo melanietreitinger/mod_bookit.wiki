@@ -30,7 +30,7 @@ Default Moodle Capabilities needed for BookIt roles:
 ## Role views
 
 > [!NOTE]
-> How to display the role names in the participants list:
+> **How to display the role names in the participants list**:
 > 1. Set the capability 'moodle/role:assign' for the role in question.
 > 2. Set the appropriate checkbox in the "Allow role to view" matrix.
 > 
@@ -40,9 +40,9 @@ For each role in the left column, select which roles that they can view, search 
 
 | Who / can see what | Role Service Team | Role Booking Person | Role Examiner | Role Support on Site | Role Observer |
 | ----- | ----- | ----- | ----- | ----- |----- |
-| Role Serviceteam | X | X | X | X | X |
-| Role Bookingperson | X | - | - | X | - |
-| Role Examiner | X | - | - | X | - |
-| Role Supportonsite | X | - | X | - | - |
-| Role Observer | X | - | X | - | - |
+| Role Service Team | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Role Booking Person | ✅ | - | - | ✅ | - |
+| Role Examiner | ✅ | - | - | ✅ | - |
+| Role Support on Site | ✅ | - | ✅ | - | - |
+| Role Observer | ✅ | - | ✅ | - | - |
 
