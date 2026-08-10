@@ -39,7 +39,7 @@ Default Moodle Capabilities needed for BookIt roles:
 * Service Team: can view all role assigments.
 * Booking Person / Examiner: can view "Service Team" and "Support on site" roles - _do they need to see "examiners" as well_?
 * Support on Site: can view all role assignments except "Observer".
-* Observer: can view only "Service Team" role assignment.
+* Observer: can see no participants and thus no role assignment.
 
 "For each role in the left column, select which roles that they can view, search and filter by."
 
