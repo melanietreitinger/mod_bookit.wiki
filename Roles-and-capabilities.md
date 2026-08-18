@@ -23,9 +23,10 @@ Default Moodle Capabilities needed for BookIt roles:
 
 | Purpose | Capability | Role Service Team | Role Booking Person | Role Examiner | Role Support on Site | Role Observer |
 | -------- | -------- |-------- |-------- |-------- |-------- |-------- |
-| Select examiners in events form | moodle/course:enrolreview | ✅ | ✅ | ✅ | ✅ | - |
-| View role names in participants list |moodle/role:assign | ✅ | - | - | ✅ | - |
-| Select examiners in events form | moodle/user:viewdetails | ✅ | ✅ | ✅ | - | - |
+| Select examiners and support persons in events form | moodle/course:enrolreview | ✅ | ✅ | ✅ | ✅ | - |
+| Select examiners and support persons in events form | moodle/user:viewdetails | ✅ | ✅ | ✅ | ✅ | - |
+| View role names in participants list | moodle/role:assign | ✅ | ✅ | ✅ | ✅ | - |
+
 
 ## Role views
 
@@ -46,8 +47,8 @@ Default Moodle Capabilities needed for BookIt roles:
 | Who / can see what | Role Service Team | Role Booking Person | Role Examiner | Role Support on Site | Role Observer |
 | ----- | ----- | ----- | ----- | ----- |----- |
 | Role Service Team | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Role Booking Person | - | - | - | - | - |
-| Role Examiner | - | - | - | - | - |
-| Role Support on Site | ✅ | ✅ | ✅ | ✅ | - |
+| Role Booking Person | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Role Examiner | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Role Support on Site | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Role Observer | - | - | - | - | - |
 
