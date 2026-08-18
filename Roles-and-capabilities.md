@@ -27,6 +27,12 @@ Default Moodle Capabilities needed for BookIt roles:
 | Select examiners and support persons in events form | moodle/user:viewdetails | ✅ | ✅ | ✅ | ✅ | - |
 | View role names in participants list | moodle/role:assign | ✅ | ✅ | ✅ | ✅ | - |
 
+> [!NOTE]
+> If you have `moodle/user:viewdetails` at **system level**, you can search everyone.
+> 
+> Otherwise we check which **courses** you *do* have that permission and search everyone who is enrolled on those courses.
+> 
+> Normally you can only search the user's name. If you have the `moodle/site:viewuseridentity` capability then we also let you search the fields which are listed as identity fields in the **'showuseridentity'** config option. For example, this might include the user's ID number or email.
 
 ## Role views
 
