@@ -25,6 +25,7 @@ Default Moodle Capabilities needed for BookIt roles:
 | -------- | -------- |-------- |-------- |-------- |-------- |-------- |
 | Select examiners and support persons in events form | moodle/course:enrolreview | ✅ | ✅ | ✅ | ✅ | - |
 | Select examiners and support persons in events form | moodle/user:viewdetails | ✅ | ✅ | ✅ | ✅ | - |
+| Show email address on user selection | moodle/site:viewuseridentity | ✅ | ✅ | ✅ | ✅ | - |
 | View role names in participants list | moodle/role:assign | ✅ | ✅ | ✅ | ✅ | - |
 
 > [!NOTE]
