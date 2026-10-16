@@ -15,35 +15,25 @@ Alternativ können die für BookIt benötigten Berechtigungen auch zu anderen (S
 ## Installation der BookIt-Rollen
 Die Rollen werden bei der Installation nicht automatisch angelegt. Sie können aber im Administrationsbereich unter „BookIt / Allgemein / Rollen-Presets“ installiert werden.
 
-![Screenshot](TODO)
+![Screenshot (TODO)]
 
 Nach der Installation befinden sich die Rollen in der Rollenübersicht von Moodle.
 
-![Screenshot](TODO)
+![Screenshot (TODO)]
 
 Die Rollen können nun in den Moodle-Kurs mit der Aktivität „BookIt“ einzelnen Personen zugewiesen werden.
 
-Standard-Rechtekonfiguration der BookIt-Rollen
-[Übersicht über die Rechte und die Zuweisung dieser zu den Rollen](Roles and capabilities)
-https://github.com/melanietreitinger/mod_bookit/wiki/Roles-and-capabilities
+![Screenshot (TODO)]
 
-Empfehlung: Das Recht, eine BookIt-Instanz in einen Kurs hinzuzufügen zu können (mod/bookit:addinstance) sollte auf (eine) einzelne Personen beschränkt werden:
+## Standard-Rechtekonfiguration der BookIt-Rollen
+[Übersicht über die Rechte und die Zuweisung dieser zu den Rollen](https://github.com/melanietreitinger/mod_bookit/wiki/Roles-and-capabilities)
 
-> [!NOTE]
-> Wichtige Informationen, die Leser auch beim Überfliegen sehen sollten.
+> #### 💡 Empfehlung: 
+> Das Recht, eine BookIt-Instanz in einen Kurs hinzuzufügen zu können (_**mod/bookit:addinstance**_) sollte auf (eine) einzelne Personen beschränkt werden.
+* Das Recht, eine BookIt-Aktivität zu einem Kurs hinzuzufügen ('mod/bookit:addinstance'), ist per default **keiner** Rolle zugewiesen.
+* Für die BookIt-Rolle „Service Team“ sollte das Recht, eine BookIt-Instanz hinzufügen zu können, **auf Kursebene** vergeben werden (“erlauben“).
 
-> [!TIP]
-> Hilfreiche Tipps, um Dinge einfacher oder besser zu machen.
-
-> [!IMPORTANT]
-> Entscheidende Informationen, die zur Erreichung des Ziels wichtig sind.
-
-> [!WARNING]
-> Kritische Details, die sofortige Aufmerksamkeit erfordern, um Fehler zu vermeiden.
-
-> [!CAUTION]
-> Negative Konsequenzen oder Risiken einer bestimmten Aktion.
+>[!NOTE]
+> In der Regel wird das Modul „BookIt“ nur einmal in einem einzigen Moodle-Kurs genutzt werden.
 
 
-![Screenshot](TODO)
-![Screenshot](TODO)
