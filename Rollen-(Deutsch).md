@@ -28,12 +28,11 @@ Die Rollen können nun in den Moodle-Kurs mit der Aktivität „BookIt“ einzel
 # Standard-Rechtekonfiguration der BookIt-Rollen
 [Übersicht über die Rechte und die Zuweisung dieser zu den Rollen](https://github.com/melanietreitinger/mod_bookit/wiki/Roles-and-capabilities)
 
-In der Regel wird das Modul „BookIt“ nur einmal in einem einzigen Moodle-Kurs genutzt.
+In der Regel wird das Modul „BookIt“ nur einmal in einem einzigen Moodle-Kurs genutzt. Das Recht, eine BookIt-Aktivität zu einem Kurs hinzuzufügen ('mod/bookit:addinstance'), ist per default **keiner** Rolle zugewiesen.
 
 > ### :bulb: Empfehlung: 
-> Das Recht, eine BookIt-Instanz in einen Kurs hinzuzufügen zu können (_**mod/bookit:addinstance**_) sollte auf (eine) einzelne Personen beschränkt werden.
-* Das Recht, eine BookIt-Aktivität zu einem Kurs hinzuzufügen ('mod/bookit:addinstance'), ist per default **keiner** Rolle zugewiesen.
-* Für die BookIt-Rolle „Service Team“ sollte das Recht, eine BookIt-Instanz hinzufügen zu können, **auf Kursebene** vergeben werden (“erlauben“).
+> * ENTWEDER: Das Recht, eine BookIt-Instanz in einen Kurs hinzuzufügen zu können (_**mod/bookit:addinstance**_) sollte auf (eine) einzelne Personen beschränkt oder von der Administration ausgeführt werden.
+> * ODER: Für die BookIt-Rolle „Service Team“ sollte das Recht, eine BookIt-Instanz hinzufügen zu können, **auf Kursebene** vergeben werden (“erlauben“).
 
 > ### :point_up: Hinweis: 
 > Damit die BookIt-Rollen „Service-Team“, „Buchende (Booking Person)“, „Prüfende (Examiner)“ und „Support vor Ort (Support on Site)“ die jeweiligen Aufgaben der Rolle durchführen können, haben Sie bei der (automatischen) Installation neben den jeweiligen BookIt-Rechten auch folgende Standard-Rechte erhalten. 
@@ -58,21 +57,21 @@ Dokumentieren Sie die Einschreibeoptionen übersichtlich und teilen Sie diese de
 ## Service-Team
 Die Rolle „Service-Team“ kann (und sollte) im Kontextlevel „System“ zugewiesen werden. Damit erhält sie weitreichende Berechtigungen für die Konfiguration von BookIt im Admin-Bereich.
 
-Sie kann damit die alltagspraktischen administrativen Einstellungen **auf Systemebene** für das BookIt-Plugin konfigurieren, wie z.B.
+### Service-Team auf Systemebene
+Sie kann hier die alltagspraktischen administrativen Einstellungen für das BookIt-Plugin konfigurieren, wie z.B.
 * Event-Details, wie optionale Felder, Standard-Rüstzeiten, Anzeigezeiträume für Prüfungstermine etc.,
 * Räume und Wochenpläne erstellen und konfigurieren,
 * Institutionen anlegen und bearbeiten,
 * Mailbenachrichtigungen aktivieren/deaktivieren und anpassen.
 
-**Auf Kursebene** kann die Rolle „Service-Team“ in der Teilnehmer/innen-Liste einzelnen Personen BookIt-Rollen zuweisen (jedoch keine Standard- oder andere Rollen der Moodle-Instanz).
+### Auf Kursebene
+Hier kann die Rolle „Service-Team“ 
+* in der Teilnehmer/innen-Liste einzelnen Personen BookIt-Rollen zuweisen (jedoch keine Standard- oder andere Rollen der Moodle-Instanz).
+* Sie kann nicht die "Rolle wechseln" und kann die Rechte von anderen Rollen im Kurs sehen, aber nicht verändern.
+* Sie kann eine BookIt-Instanz im Kurs anlegen und einrichten.
 
-Sie kann nicht die "Rolle wechseln" und kann die Rechte von anderen Rollen im Kurs sehen, aber nicht verändern.
-
-Sie kann eine BookIt-Instanz im Kurs anlegen und einrichten.
-
-Innerhalb des Moduls BookIt (**auf Pluginebene**) für die Prüfungsbuchungen hat die Rolle „Service-Team“ alle verwalterischen Rechte. 
-
-Sie kann
+### Auf Pluginebene
+Innerhalb des Moduls BookIt hat die Rolle „Service-Team“ alle verwalterischen Rechte. Sie kann
 * Events anlegen und grundsätzlich alle Details einsehen und bearbeiten, unabhängig davon, ob sie selbst oder von Buchenden angelegt wurden,
 * den Status einer Buchungsanfrage (eines Events) zuweisen oder ändern und in der Event-Übersicht nach dem Status filtern,
 * interne (nur dem Service-Team zugängliche) Event-Felder erstellen, einsehen und bearbeiten.
