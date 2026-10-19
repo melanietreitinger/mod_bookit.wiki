@@ -1,6 +1,7 @@
 ### 🇬🇧 English Documentation
 * [Welcome](https://github.com/melanietreitinger/mod_bookit/wiki)
 * [Roles and capabilities (en)](https://github.com/melanietreitinger/mod_bookit/wiki/EN‐Roles-and-capabilities-(English))
+* [Standard translations/Standard Übersetzungen](https://github.com/melanietreitinger/mod_bookit/wiki/Standard%E2%80%90%C3%9Cbersetzungen---Standard-translations)
 
 ---
 
@@ -10,5 +11,5 @@
 * [Konfiguration (de)](https://github.com/melanietreitinger/mod_bookit/wiki/DE‐Konfiguration-(Deutsch))
 * [Rollen (de)](https://github.com/melanietreitinger/mod_bookit/wiki/DE‐Rollen-(Deutsch))
    * [Roles and capabilities (en)](https://github.com/melanietreitinger/mod_bookit/wiki/EN‐Roles-and-capabilities-(English))
-* [Standard translations](https://github.com/melanietreitinger/mod_bookit/wiki/Standard-translations)
+* [Standard translations/Standard Übersetzungen](https://github.com/melanietreitinger/mod_bookit/wiki/Standard%E2%80%90%C3%9Cbersetzungen---Standard-translations)
 
