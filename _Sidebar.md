@@ -1,8 +1,3 @@
-### 🌐 Language / Sprache
-[English](Home) | [Deutsch](DE-Home)
-
----
-
 ### 🇬🇧 English Documentation
 * [Welcome](https://github.com/melanietreitinger/mod_bookit/wiki)
 * [Roles and capabilities (en)](https://github.com/melanietreitinger/mod_bookit/wiki/Roles-and-capabilities)
