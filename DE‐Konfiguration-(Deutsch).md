@@ -4,11 +4,9 @@ Nach der Installation erscheint ein **neuer Menüpunkt** in der Hauptnavigation 
 
 <img width="75%" height="75%" alt="DE-nav-menuitem" src="https://github.com/user-attachments/assets/adff0c6f-762f-4831-8011-4d11d113a474" />
 
-
 Die Konfiguration ist ebenfalls über **Plugins → Aktivitäten** erreichbar:
 
 <img width="50%" height="50%" alt="DE-siteadministration-bookit" src="https://github.com/user-attachments/assets/0083314f-74bb-487c-a923-b110a2482379" />
-
 
 Die Admin-Einstellungen von BookIt sind in folgende Bereiche unterteilt:
 - Kalender 
@@ -30,9 +28,7 @@ Nach der Installation sollten zuerst die **BookIt-Rollen** installiert werden.
 
 > #### :bulb: Ausführliche Informationen zu den BookIt-Rollen finden sich hier: [BookIt-Rollen-Dokumentation](https://github.com/melanietreitinger/mod_bookit/wiki/DE%E2%80%90Rollen-(Deutsch))
 
-
 <img width="650" height="350" alt="DE-role-install" src="https://github.com/user-attachments/assets/41670323-84cc-4ab8-b75a-0ec7fc90e431" />
-
 
 > #### :point_up: Rolle „Service-Team“
 > Die Rolle „Service-Team“ muss auf System-Ebene vergeben werden („Assign system roles“), 
@@ -69,22 +65,21 @@ Dafür wird die [Custom fields API](https://moodledev.io/docs/5.2/apis/core/cust
 
 Beispiel:
 
-![Screenshot](TODO)
+<img width="50%" height="50%" alt="DE-customfield-admin" src="https://github.com/user-attachments/assets/a355f82c-4079-4a44-8dcd-4fb93cdf0dbb" />
 
-![Screenshot](TODO)
+**Ansicht im Buchungsformular:**
 
-Ansicht im Buchungsformular:
+<img width="50%" height="50%" alt="DE-customfield-bookingform" src="https://github.com/user-attachments/assets/bd35c5ac-2297-4491-82ae-0f8cd1115262" />
 
-![Screenshot](TODO)
 
 ## Räume
 
+> #### :point_up: Für die Nutzung von BookIt muss grundsätzlich ein Raum vorhanden sein, dem ein aktiver Wochenplan zugeordnet ist, damit man Termine buchen kann.
+
 Nach der Installation ist in BookIt bereits **ein Standard-Raum mit einem Standard-Wochenplan** angelegt.
 
-> [!NOTE]
-> Für die Nutzung von BookIt muss grundsätzlich ein Raum vorhanden sein, dem ein aktiver Wochenplan zugeordnet ist, damit man Termine buchen kann.
+<img width="50%" height="50%" alt="DE-default-room" src="https://github.com/user-attachments/assets/d566d9f2-0b68-4905-aca7-c215b6d11bcd" />
 
-![Screenshot](TODO)
 
 **Der Standard-Raum hat folgende Eigenschaften**:
 
