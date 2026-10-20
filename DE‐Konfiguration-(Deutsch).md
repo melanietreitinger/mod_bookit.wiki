@@ -1,12 +1,14 @@
 # BookIt Admin Einstellungen
 
-Nach der Installation erscheint ein neuer Menüpunkt in der Hauptnavigation von Moodle:
+Nach der Installation erscheint ein **neuer Menüpunkt** in der Hauptnavigation von Moodle:
 
-![Screenshot](TODO)
+<img width="75%" height="75%" alt="DE-nav-menuitem" src="https://github.com/user-attachments/assets/adff0c6f-762f-4831-8011-4d11d113a474" />
 
-Die Konfiguration ist ebenfalls über Plugins → Aktivitäten erreichbar:
 
-![Screenshot](TODO)
+Die Konfiguration ist ebenfalls über **Plugins → Aktivitäten** erreichbar:
+
+<img width="50%" height="50%" alt="DE-siteadministration-bookit" src="https://github.com/user-attachments/assets/0083314f-74bb-487c-a923-b110a2482379" />
+
 
 Die Admin-Einstellungen von BookIt sind in folgende Bereiche unterteilt:
 - Kalender 
@@ -26,11 +28,13 @@ Der Bereich „Allgemeine Einstellungen“ ist nur für Administratoren (Site-Ad
 
 Nach der Installation sollten zuerst die **BookIt-Rollen** installiert werden.
 
-Ausführliche Informationen zu den BookIt-Rollen finden sich hier: [BookIt-Rollen-Dokumentation](ROLES.md)
+> #### :bulb: Ausführliche Informationen zu den BookIt-Rollen finden sich hier: [BookIt-Rollen-Dokumentation](https://github.com/melanietreitinger/mod_bookit/wiki/DE%E2%80%90Rollen-(Deutsch))
 
-![Screenshot](TODO)
 
-> [!NOTE]
+<img width="650" height="350" alt="DE-role-install" src="https://github.com/user-attachments/assets/41670323-84cc-4ab8-b75a-0ec7fc90e431" />
+
+
+> #### :point_up: Rolle „Service-Team“
 > Die Rolle „Service-Team“ muss auf System-Ebene vergeben werden („Assign system roles“), 
 > damit diese Rolle auch Einstellungen für BookIt vornehmen kann.
 
