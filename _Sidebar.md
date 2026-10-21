@@ -1,5 +1,6 @@
 ### 🇬🇧 English Documentation
 * [Home](https://github.com/melanietreitinger/mod_bookit/wiki)
+* [Admin settings (en)](https://github.com/melanietreitinger/mod_bookit/wiki/EN%E2%80%90Settings-(en))
 * [Roles and capabilities (en)](https://github.com/melanietreitinger/mod_bookit/wiki/EN‐Roles-and-capabilities-(English))
 * [Standard translations / Standard Übersetzungen](https://github.com/melanietreitinger/mod_bookit/wiki/Standard%E2%80%90%C3%9Cbersetzungen---Standard-translations)
 
