@@ -141,7 +141,8 @@ In BookIt lassen sich Wochenpläne definieren, die festlegen, in welchen Zeiträ
 
 Das bedeutet, dass jedem Raum ein Wochenplan zugewiesen werden muss, damit er gebucht werden kann.
 
-![Screenshot](TODO)
+<img width="50%" height="50%" alt="DE-room-weekplan" src="https://github.com/user-attachments/assets/91d67f81-454b-4aa3-b01f-e1b24af95367" />
+
 
 Nach der Installation ist in BookIt bereits ein Standard-Raum mit einem Standard-Wochenplan angelegt.
 
@@ -149,14 +150,15 @@ Nach der Installation ist in BookIt bereits ein Standard-Raum mit einem Standard
 - Mo – Fr 9:00-17:00
 - Dauer: unbegrenzt
 
-![Screenshot](TODO)
 
 ### Gültigkeit
 Wochenpläne können unbegrenzt oder für einen bestimmten Zeitraum gültig sein.
 
 Ohne einen Wochenplan, der zum gewünschten Zeitraum aktiv ist, lassen sich keine Buchungen vornehmen!
 
-![Screenshot](TODO)
+<img width="50%" height="50%" alt="DE-weekplan-assignment" src="https://github.com/user-attachments/assets/4f055892-6fa6-47c2-9a12-50924071ca31" />
+
+
 
 ### Blocker
 Die definierten regelmäßigen Zeiten können durch Blocker eingeschränkt werden.
@@ -166,7 +168,8 @@ Zu diesen Zeiten können dann **keine** Buchungen gemacht werden.
 - Blocker können raumspezifisch oder global sein.
 - „Global“ bedeutet, dass der Blocker für alle Räume gilt.
 
-![Screenshot](TODO)
+<img width="75%" height="75%" alt="DE-weekplan-blockers" src="https://github.com/user-attachments/assets/a2f9e434-6346-4f4b-b146-30d4d19becdd" />
+
 
 ## Institutionen
 Hier kann man die Liste der Institutionen pflegen, die im Buchungsformular zur Auswahl stehen.
@@ -175,15 +178,10 @@ Die Auswahl der Institution hat einen rein informativen, organisatorischen Zweck
 
 Nach der Installation des Plugins ist bereits eine „Standard-Institution“ angelegt.
 
-![Screenshot](TODO)
-
 Diese „Standard-Institution“ kann man umbenennen bzw. löschen und weitere Institutionen anlegen:
 
-![Screenshot](TODO)
+<img width="50%" height="50%" alt="DE-institutions" src="https://github.com/user-attachments/assets/7411f339-813b-4ece-9c9b-b80af2ed3d7d" />
 
-**Ansicht im Buchungsformular**
-
-![Screenshot](TODO)
 
 ## Benachrichtigungen
 
