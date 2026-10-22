@@ -25,9 +25,10 @@ Dies ist die Dokumentation aus Sicht der Rollen Service-Team, Buchende & Prüfen
 
 <a name="uebersicht_anwendung"></a>
 ## Übersicht zu Anwendung und Rollen
-## Anwendung
+### Anwendung
+...
 
-## Rollen
+### Rollen
 Eine ausführliche Beschreibung der Rollen in BookIt finden Sie in der [Rollendokumentation](https://github.com/melanietreitinger/mod_bookit/wiki/DE%E2%80%90Rollen-(Deutsch)).
 
 | Rolle | Anwendung |
@@ -80,28 +81,94 @@ Dokumentieren Sie die Einschreibeoptionen übersichtlich und teilen Sie diese de
 <a name="my_events"></a>
 ### "Meine Termine" für Buchungsperson und Prüfungsverantwortliche
 Neben dem Hauptreiter „Kalender“ steht ein weiterer Hauptreiter zur Verwaltung eigener Termine zur Verfügung. Die Bezeichnung dieses Hauptreiters ist abhängig von der jeweiligen Nutzendenrolle:
-* Buchende und Prüfungsverantwortliche sehen den Reiter„Meine Termine“
-* Support vor Ort und Service-Team sehen den Reiter „Buchungen verwalten“
+* Buchende und Prüfungsverantwortliche sehen den Reiter „Meine Termine“
+* Support vor Ort und Service-Team sehen den Reiter „Anfragen-Arbeitsbereich“
 
 Der jeweilige Reiter umfasst alle Termine, an denen der Nutzende im Rahmen des Prüfungsprozesses selbst beteiligt ist.
 
 <a name="request_workspace"></a>
-### "Buchungen verwalten" für Support vor Ort und Service Team
+### "Anfragen-Arbeitsbereich" für Support vor Ort und Service Team
 ![Screenshot: Reiter „Kalender“ und „Meine Termine“](#)
 
 Mit Auswahl des Reiters „Meine Termine“ öffnet sich der Event-Verwaltungsbereich für Buchungspersonen und Prüfungsverantwortliche. Es stehen zwei Reiter zur Auswahl:
-    • Für aktuelle und zukünftige Termine: „Meine Termine“
-    • Für vergangene Termine: „History“
+* Für aktuelle und zukünftige Termine: „Meine Termine“
+* Für vergangene Termine: „History“
 
 ![Screenshot: Reiter „Meine Termine“ und „History“ inkl. Such- und Filterbereich](#)
 
 #### Meine Termine
 Im Reiter „Meine Termine“ werden aktuelle und zukünftige Termine verwaltet. Termine können mit „Suche“ nach ihrem Titel durchsucht werden. 
+
 Termine können außerdem nach Buchungsstatus, Fakultät, Zeitraum und der Beteiligung gefiltert werden. In der Standard-Filtereinstellung sind die Filter gesetzt auf:
-    • Buchungsstatus: Neu, In Bearbeitung, Angenommen
-    • Einrichtung: Alle Einrichgungen
-    • Semester: Kein Semester
-    • Assignment: All
+* Buchungsstatus: Neu, In Bearbeitung, Angenommen
+* Fakultät: Alle Fakultäten
+* Semester: Kein Semester
+* Zuweisung: Alle
+
+Filteranpassungen können über „Filter anwenden“ gespeichert werden. Angepasste Filtereinstellungen werden sessionübergreifend, d.h. dauerhaft gespeichert. Die Standard-Filtereinstellungen können mit dem Button „Filter zurücksetzen“ jederzeit wiederhergestellt werden.
+Die durch gesuchte bzw. gefilterte Termine werden numerisch dargestellt und tabellarisch aufgelistet.
+
+![Screenshot: Meine Termine: Numerische Anzeige gefundener Termine und tabellarische Terminübersicht](#)
+
+Die tabellarische Auflistung besteht aus den Spalten:
+* Datum und Uhrzeit (auf- und absteigend sortierbar)
+* Titl (Link zum Termin) (alphabetisch auf- und absteigend sortierbar)
+* Raum (alphabetisch auf- und absteigend sortierbar)
+* Verantwortliche Person (alphabetisch auf- und absteigend sortierbar)
+* Meine Rolle (alphabetisch auf- und absteigend sortierbar)
+* Buchungsstatus
+* Aktionen (Buchung stornieren)
+
+#### Export
+Für eine externe Kalenderintegration der Termine lässt sich über den Button „Export events“ eine .ics-Datei erzeugen. 
+
+![Screenshot: Export-Events Fenster](#)
+
+Das Event-Export Fenster zeigt alle eigenen aktuellen, zukünftigen und vergangenen Termine. Diese können über „Suche“ durchsucht werden nach
+* Titel
+* Raum
+* Institut
+* Status 
+
+Die Termine können außerdem nach einem definierten Zeitraum gefiltert werden. Die Filter werden hier nicht sessionübergreifend gespeichert.  In der Standardeinstellung ist die aktuelle Woche eingestellt. Über „Zurücksetzen“ kann die Standardeinstellung jederzeit wiederhergestellt werden.
+
+Select/Deselect All
+
+Mit dem Button „Export“ wird die .ics-Datei erzeugt und automatisch heruntergeladen. Die .ics-Datei bildet den aktuellen Terminstatus zum Zeitpunkt des Exports ab. Eine automatische Synchronisierung bei Änderung, Löschung etc. findet nicht statt.
+Da auch vergangene Termine zum Export gezeigt, durchsucht und gefiltert werden können, ist die Export-Funktion im Reiter History obsolet und wird nicht angeboten.
+
+#### History
+Im Reiter „History“ werden vergangene Termine verwaltet. Termine können nach ihrem Titel durchsucht werden. Termine können außerdem nach Buchungsstatus, Fakultät, Zeitraum und der Beteiligung gefiltert werden. In der Standard-Filtereinstellung sind die Filter gesetzt auf:
+* Buchungsstatus: Kein Status asugewählt
+* Fakultät: Alle Fakultäten
+* uweisung: Alle
+
+Filteranpassungen können über „Filter anwenden“ gespeichert werden. Angepasste Filtereinstellungen werden sessionübergreifend, d.h. dauerhaft gespeichert. Die Standard-Filtereinstellungen können mit dem Button „Filter zurücksetzen“ jederzeit wiederhergestellt werden.
+Analog zum Reiter „Meine Termine“ werden gesuchte bzw. gefilterte Termine numerisch dargestellt und tabellarisch aufgelistet.
+
+
+# Request workspace für Support und Service Team (Denise)
+
+![Screenshot: Export-Events Fenster](#)
+[Screenshot: Reiter „Request workspace“ mit Anzeige der Anzahl in Bearbeitung befindlicher Termine (gelb) und neuer Termine (grau)]
+
+Im „Request workspace“ werden aktuelle, zukünftige und vergangene Termine verwaltet. Um dem Service-Team und Supprtpersonen handlungsbedarf für Termine zu signalisieren, zeigt der Reiter „Request workspace“ bereits in der Übersicht die Anzahl in Bearbeitung befindlicher Termine numerisch in gelb und die Anzahl neuer Termine numerisch in grau.
+Mit Auswahl des Reiters „Request workspace“ öffnet sich der Event-Verwaltungsbereich für Supportpersonen und das Service-Team.  Es stehen fünf Reiter zur Auswahl, je nach Buchungsstatus bzw. Aktualität:
+    • Für alle Anfragen: „All requests“
+    • Für offene Anfrage: „Open requests“
+    • Für bestätigte Termine: „Confirmed bookings“
+    • Für abgelehnte Termine (durch Service/Support) Termine und gelöschte Termine (durch Buchende/Prüfende): „Rejcected and cancelled“
+    • Für vergangene Termine: „History“
+
+
+[Screenshot: Reiter-Auswahl inkl. Filterbereich]
+
+
+
+
+
+
+
 
 <a name="termine_verwalten"></a>
 ## Prüfungstermine verwalten
@@ -125,4 +192,4 @@ Hier steht der Text...
 
 <a name="termine_exportieren"></a>
 ### Termine exportieren
-Hier steht der Text...
+Die Rollen Buchende, Prüfende, Support und Service Team können in der Kalenderansicht über den Button „Ereignisse exportieren“ eine Filtermaske aufrufen, um eine Exportdatei aus einer Auswahl an Events zu erzeugen. Diese kann als ical-Datei in eigene Kalender importiert werden.
