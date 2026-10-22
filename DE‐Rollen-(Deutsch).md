@@ -15,15 +15,15 @@ Alternativ können die für BookIt benötigten Berechtigungen auch zu anderen (S
 # Installation der BookIt-Rollen
 Die Rollen werden bei der Installation nicht automatisch angelegt. Sie können aber im Administrationsbereich unter „BookIt / Allgemein / Rollen-Presets“ installiert werden.
 
-![Screenshot (TODO)]
+![Screenshot](#)
 
 Nach der Installation befinden sich die Rollen in der Rollenübersicht von Moodle.
 
-![Screenshot (TODO)]
+![Screenshot](#)
 
 Die Rollen können nun in den Moodle-Kurs mit der Aktivität „BookIt“ einzelnen Personen zugewiesen werden.
 
-![Screenshot (TODO)]
+![Screenshot](#)
 
 # Standard-Rechtekonfiguration der BookIt-Rollen
 [Übersicht über die Rechte und die Zuweisung dieser zu den Rollen](https://github.com/melanietreitinger/mod_bookit/wiki/Roles-and-capabilities)
