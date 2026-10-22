@@ -213,33 +213,80 @@ Das Event-Export Fenster zeigt alle aktuellen, zukünftigen und vergangenen Term
     • Raum
     • Institut
     • Status 
+
 Die Termine können außerdem nach einem definierten Zeitraum gefiltert werden. Die Filter werden hier nicht sessionübergreifend gespeichert. In der Standardeinstellung ist das aktuelle Jahr eingestellt. Über „Reset range“ kann die Standardeinstellung jederzeit wiederhergestellt werden.
-Mit dem Button „Export“ wird die .ics-Datei erzeugt und automatisch heruntergeladen. Die .ics-Datei bildet den aktuellen Terminstatus zum Zeitpunkt des Exports ab. Eine automatische Synchrionisierung bei Änderung, Löschung etc. findet nicht statt.
+
+Mit dem Button „Export“ wird die .ics-Datei erzeugt und automatisch heruntergeladen. Die .ics-Datei bildet den aktuellen Terminstatus zum Zeitpunkt des Exports ab. Eine automatische Synchronisierung bei Änderung, Löschung etc. findet nicht statt.
 
 
 
 
 
 <a name="termine_verwalten"></a>
-## Prüfungstermine verwalten
-Hier steht der Text...
+# Prüfungstermine verwalten
+ [Grafik Workflow in Bearbeitung](https://app.diagrams.net/#Hmelanietreitinger%2Fbuchungstool%2Fmain%2FWorkflow_Pr%C3%BCfungsbuchung.drawio%23%7B%22pageId%22%3A%22rsHJdifuD9iGr9NYwkEZ%22%7D)
+
 
 <a name="termine_suchen"></a>
-### Termine sehen und freie Termine suchen
-Hier steht der Text...
+## Termine sehen und freie Termine suchen
+_Rollen: Buchende, Prüfende, Service-Team, Support, Beobachtende_
+
+Der Terminkalender zeigt die Raumbelegung je nach Auswahl in einer Monats-, Wochen-, Tages- oder Listenansicht. 
+
+Je nach Rolle werden Termine unterschiedlich dargestellt:
+
+| Rolle | Buchungsstatus: Neu | Buchungsstatus: In Bearbeitung | Buchungsstatus: Bestätigt |
+| :--- | :--- | :--- | :--- |
+| Buchende | Sieht Termine ausgegraut, eigene Termine mit Details | Sieht Termine ausgegraut,  eigene Termine mit Details | Sieht Termine vollfarbig, eigene mit Details |
+| Prüfende | Sieht Termine ausgegraut, eigene Termine mit Details | Sieht Termine ausgegraut,  eigene Termine mit Details | Sieht Termine vollfarbig, eigene mit Details |
+| Beobachtende | Sieht Termine ausgegraut | Sieht Termine ausgegraut | Sieht Termine vollfarbig |
+| Support vor Ort | Sieht Termine ausgegraut | Sieht Termine ausgegraut, eigene Termine mit Details | Sieht Termine vollfarbig mit Details |
+| Service-Team | Sieht Termine ausgegraut mit Details | Sieht Termine ausgegraut mit Details | Sieht Termine vollfarbig  mit Details |
+
+![Screenshot](#)
+
+
 
 <a name="termine_buchen"></a>
-### Termine buchen
-Hier steht der Text...
+## Termine buchen
+Für die Terminbuchung muss das Buchungsformular über den Button „Buchungsanfrage“ oder via Klick in den Kalender geöffnet werden. 
+
+_Buchende_
+Die Person, die den Termin in das Buchungsformular einträgt, wird automatisch zur/zum Buchenden.
+
+Zunächst muss eine Raumauswahl getroffen werden. Falls mehr als ein Raum zur Verfügung steht, können die im Raumtitel enthaltenen Details bei der Auswahl unterstützen.
+
+Zusätzlich zur Termindauer wird (wenn konfiguriert) Zusatzzeit als technische Rüstzeit für elektronische Klausuren hinterlegt. 
+
+Übersteigt die  Zahl der Teilnehmenden die Raumkapazität, erscheint eine Fehlermeldung.
+
+Nach dem Absenden des Buchungsformulars wird die Buchungsperson per Email über den Eingang der neuen Buchungsanfrage benachrichtigt.
+
+![Screenshot Buchungsformular](#)
+
+_Prüfungsverantwortliche_
+Die Person, die im Termin als Prüfungsverantwortliche/r hinterlegt wird, erhält automatisch die Rolle "Prüfende" und wird per E-Mail über die neue Buchungsanfrage benachrichtigt.
+
+_Support vor Ort_
+Die Person, die im Termin als „Support vor Ort“ hinterlegt wird, erhält ebenfalls eine Benachrichtigung darüber. Sie kann dann Details zum Termin sehen, interne Felder bearbeiten und alternative Support Personen zuweisen.
+
+_Service Team_
+Die Rolle Service Team erhält eine E-Mail-Benachrichtigung bei Eingang einer neuen Raumanfrage. Sie kann die internen Felder ergänzen und den Buchungsstatus aktualisieren.
+
+
 
 <a name="termine_ändern"></a>
-### Termine ändern
-Hier steht der Text...
+## Termine ändern
+Solange einem Termin der Status „Neu“ zugeordnet ist, können Buchende und Prüfende Änderungen an ihren Buchungsanfragen vornehmen. Buchende, Prüfende, Service Team und ggf. Support (wenn bereits eingetragen) werden per E-Mail über Änderungen informiert. Auch wenn der Status des Termins durch das Service Team geändert wird, erhalten die genannten Rollen eine E-Mail-Benachrichtigung.
+
 
 <a name="termine_stornieren"></a>
-### Termine stornieren
-Hier steht der Text...
+## Termine stornieren
+Solange einem Termin der Status „Neu“ zugeordnet ist, können Buchende und Prüfende eine Buchungsanfragen stornieren, in dem sie den Status auf „Storniert“ setzen. Buchende, Prüfende, Service Team und ggf. Support vor Ort (wenn bereits eingetragen) werden per E-Mail über Änderungen informiert. Eine spätere Stornierung ist nur dem Service Team möglich, in dem der Status auf „Storniert“ oder „Abgelehnt“ gesetzt wird.
+
 
 <a name="termine_exportieren"></a>
-### Termine exportieren
+## Termine exportieren
 Die Rollen Buchende, Prüfende, Support und Service Team können in der Kalenderansicht über den Button „Ereignisse exportieren“ eine Filtermaske aufrufen, um eine Exportdatei aus einer Auswahl an Events zu erzeugen. Diese kann als ical-Datei in eigene Kalender importiert werden.
+
+![Screenshot](#)
