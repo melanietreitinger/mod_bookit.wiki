@@ -5,7 +5,8 @@ Dies ist die Dokumentation aus Sicht der Rollen Service-Team, Buchende & Prüfen
 * [Übersicht zu Anwendung und Rollen](#uebersicht_anwendung)
 * [BookIt-Einstellungen für Service-Team](#einstellungen_serviceteam)
 * [Kurseinschreibung und Rollenzuweisung](#kurseinschreibung_rollenzuweisung)
-* [Übersicht des Kalenders](#uebersicht_kalender)
+* [Übersichten des Kalenders](#uebersicht_kalender)
+  * [Kalenderansichten](#kalenderansichten)
   * ["Meine Termine" für Buchungsperson und Prüfungsverantwortliche](#my_events)
   * ["Buchungen verwalten" für Support und Service Team](#request_workspace)
 * [Prüfungstermine verwalten](#termine_verwalten)
@@ -18,17 +19,19 @@ Dies ist die Dokumentation aus Sicht der Rollen Service-Team, Buchende & Prüfen
 ---
 
 <a name="einleitung"></a>
-## Einleitung BookIt
+# Einleitung BookIt
 * Kurzbeschreibung
 * Zielsetzung BookIt
 * Zielgruppen
 
+
+
 <a name="uebersicht_anwendung"></a>
-## Übersicht zu Anwendung und Rollen
-### Anwendung
+# Übersicht zu Anwendung und Rollen
+## Anwendung
 ...
 
-### Rollen
+## Rollen
 Eine ausführliche Beschreibung der Rollen in BookIt finden Sie in der [Rollendokumentation](https://github.com/melanietreitinger/mod_bookit/wiki/DE%E2%80%90Rollen-(Deutsch)).
 
 | Rolle | Anwendung |
@@ -40,8 +43,9 @@ Eine ausführliche Beschreibung der Rollen in BookIt finden Sie in der [Rollendo
 | Beobachtende | Externe Einrichtungen oder Raumbuchende |
 
 
+
 <a name="einstellungen_serviceteam"></a>
-## BookIt-Einstellungen für Service-Team
+# BookIt-Einstellungen für Service-Team
 Ein Administrator schreibt eine Person mit der Rolle „Teacher“ in den Kurs ein, in dem das Plugin BookIt genutzt werden soll und gibt ihr dort die Rolle „Service-Team“.
 
 Personen mit der Rolle „Service-Team“ verfügen über folgende Berechtigungen:
@@ -55,48 +59,55 @@ Personen mit der Rolle „Service-Team“ verfügen über folgende Berechtigunge
 
 Nähere Details zu den verschiedenen Einstellungen werden in der Dokumentation für Administrator*innen beschrieben und gelten auch für die Rolle „Service Team“: [BookIt Admin Einstellungen](https://github.com/melanietreitinger/mod_bookit/wiki/DE%E2%80%90Konfiguration-(Deutsch)).
 
+
+
 <a name="kurseinschreibung_rollenzuweisung"></a>
-## Kurseinschreibung und Rollenzuweisung
+# Kurseinschreibung und Rollenzuweisung
 Da die Prüfungsbuchungsverwaltung an Hochschulen in der Regel eine größere Anzahl beteiligter Personen umfasst, wird eine manuelle Einschreibung und die zugehörige Rollenzuweisung nur in Einzelfällen praktikabel umsetzbar sein. Daher ist es sinnvoll zu konfigurieren, dass sich die am Buchungsprozess beteiligten Personen selbst in den Kurs mit dem BookIt-Modul einschreiben können. Einschreibemethoden konfigurieren kann standardmäßig nur die Rolle „Trainer/in (editingteacher)“. Mindestens eine Person im Kurs benötigt dafür also die Rolle „Trainer/in (editingtecher)“!
 
 Wir empfehlen für jede BookIt-Rolle eine Selbsteinschreibung mit Rollenzuweisung, die jeweils auf einem unterschiedlichen Einschreibeschlüssel (Enrolment key) basiert. Je nach dem, welche Rolle benötigt wird, muss der entsprechende Einschreibeschlüssel im richtigen Eingabefeld der zugehörigen Selbsteinschreibungsmethode eingegeben werden (siehe Screenshot).
 
 Dokumentieren Sie die Einschreibeoptionen übersichtlich und teilen Sie diese den Zielgruppen mit.
 
-![Screenshot: Selbsteinschreibung mit Rollenzuweisung und unterschiedlichen Einschreibeschlüsseln](#)
-
 > ### :bulb: Empfehlung: Erstellen Sie drei separate Selbsteinschreibemethoden:
 > * je eine für die Rollen: "Buchende", "Prüfende" und "Beobachtende",
 > * jeweils mit verschiedenen Einschreibeschlüsseln.
 
+![Screenshot: Selbsteinschreibung mit Rollenzuweisung und unterschiedlichen Einschreibeschlüsseln](#)
+
+
+
 <a name="uebersicht_kalender"></a>
-## Übersicht des Kalenders
-### Kalender
+# Übersichten des Kalenders
+<a name="kalenderansichten"></a>
+## Kalender
 * Ansichten (Woche, Monat...)
 * Filter
 * Request Booking
 
 [Öffentlicher Link](#)
 
+
 <a name="my_events"></a>
-### "Meine Termine" für Buchungsperson und Prüfungsverantwortliche
+## "Meine Termine" für Buchungsperson und Prüfungsverantwortliche
 Neben dem Hauptreiter „Kalender“ steht ein weiterer Hauptreiter zur Verwaltung eigener Termine zur Verfügung. Die Bezeichnung dieses Hauptreiters ist abhängig von der jeweiligen Nutzendenrolle:
 * Buchende und Prüfungsverantwortliche sehen den Reiter „Meine Termine“
 * Support vor Ort und Service-Team sehen den Reiter „Anfragen-Arbeitsbereich“
 
 Der jeweilige Reiter umfasst alle Termine, an denen der Nutzende im Rahmen des Prüfungsprozesses selbst beteiligt ist.
 
+
 <a name="request_workspace"></a>
-### "Anfragen-Arbeitsbereich" für Support vor Ort und Service Team
+## "Anfragen-Arbeitsbereich" für Support vor Ort und Service Team
 ![Screenshot: Reiter „Kalender“ und „Meine Termine“](#)
 
 Mit Auswahl des Reiters „Meine Termine“ öffnet sich der Event-Verwaltungsbereich für Buchungspersonen und Prüfungsverantwortliche. Es stehen zwei Reiter zur Auswahl:
 * Für aktuelle und zukünftige Termine: „Meine Termine“
-* Für vergangene Termine: „History“
+* Für vergangene Termine: „Historie“
 
-![Screenshot: Reiter „Meine Termine“ und „History“ inkl. Such- und Filterbereich](#)
+![Screenshot: Reiter „Meine Termine“ und „Historie“ inkl. Such- und Filterbereich](#)
 
-#### Meine Termine
+### Meine Termine
 Im Reiter „Meine Termine“ werden aktuelle und zukünftige Termine verwaltet. Termine können mit „Suche“ nach ihrem Titel durchsucht werden. 
 
 Termine können außerdem nach Buchungsstatus, Fakultät, Zeitraum und der Beteiligung gefiltert werden. In der Standard-Filtereinstellung sind die Filter gesetzt auf:
@@ -119,7 +130,7 @@ Die tabellarische Auflistung besteht aus den Spalten:
 * Buchungsstatus
 * Aktionen (Buchung stornieren)
 
-#### Export
+### Export
 Für eine externe Kalenderintegration der Termine lässt sich über den Button „Export events“ eine .ics-Datei erzeugen. 
 
 ![Screenshot: Export-Events Fenster](#)
@@ -132,39 +143,78 @@ Das Event-Export Fenster zeigt alle eigenen aktuellen, zukünftigen und vergange
 
 Die Termine können außerdem nach einem definierten Zeitraum gefiltert werden. Die Filter werden hier nicht sessionübergreifend gespeichert.  In der Standardeinstellung ist die aktuelle Woche eingestellt. Über „Zurücksetzen“ kann die Standardeinstellung jederzeit wiederhergestellt werden.
 
-Select/Deselect All
+Select/Deselect All ??
 
 Mit dem Button „Export“ wird die .ics-Datei erzeugt und automatisch heruntergeladen. Die .ics-Datei bildet den aktuellen Terminstatus zum Zeitpunkt des Exports ab. Eine automatische Synchronisierung bei Änderung, Löschung etc. findet nicht statt.
-Da auch vergangene Termine zum Export gezeigt, durchsucht und gefiltert werden können, ist die Export-Funktion im Reiter History obsolet und wird nicht angeboten.
+Da auch vergangene Termine zum Export gezeigt, durchsucht und gefiltert werden können, ist die Export-Funktion im Reiter "Historie" obsolet und wird nicht angeboten.
 
-#### History
-Im Reiter „History“ werden vergangene Termine verwaltet. Termine können nach ihrem Titel durchsucht werden. Termine können außerdem nach Buchungsstatus, Fakultät, Zeitraum und der Beteiligung gefiltert werden. In der Standard-Filtereinstellung sind die Filter gesetzt auf:
-* Buchungsstatus: Kein Status asugewählt
+
+### Historie
+Im Reiter „Historie“ werden vergangene Termine verwaltet. Termine können nach ihrem Titel durchsucht werden. Termine können außerdem nach Buchungsstatus, Fakultät, Zeitraum und der Beteiligung gefiltert werden. In der Standard-Filtereinstellung sind die Filter gesetzt auf:
+* Buchungsstatus: Kein Status ausgewählt
 * Fakultät: Alle Fakultäten
-* uweisung: Alle
+* Zuweisung: Alle
 
 Filteranpassungen können über „Filter anwenden“ gespeichert werden. Angepasste Filtereinstellungen werden sessionübergreifend, d.h. dauerhaft gespeichert. Die Standard-Filtereinstellungen können mit dem Button „Filter zurücksetzen“ jederzeit wiederhergestellt werden.
 Analog zum Reiter „Meine Termine“ werden gesuchte bzw. gefilterte Termine numerisch dargestellt und tabellarisch aufgelistet.
 
 
-# Request workspace für Support und Service Team (Denise)
 
-![Screenshot: Export-Events Fenster](#)
-[Screenshot: Reiter „Request workspace“ mit Anzeige der Anzahl in Bearbeitung befindlicher Termine (gelb) und neuer Termine (grau)]
+<a name="request_workspace"></a>
+## "Buchungen verwalten" für Support und Service Team
 
-Im „Request workspace“ werden aktuelle, zukünftige und vergangene Termine verwaltet. Um dem Service-Team und Supprtpersonen handlungsbedarf für Termine zu signalisieren, zeigt der Reiter „Request workspace“ bereits in der Übersicht die Anzahl in Bearbeitung befindlicher Termine numerisch in gelb und die Anzahl neuer Termine numerisch in grau.
-Mit Auswahl des Reiters „Request workspace“ öffnet sich der Event-Verwaltungsbereich für Supportpersonen und das Service-Team.  Es stehen fünf Reiter zur Auswahl, je nach Buchungsstatus bzw. Aktualität:
-    • Für alle Anfragen: „All requests“
-    • Für offene Anfrage: „Open requests“
-    • Für bestätigte Termine: „Confirmed bookings“
-    • Für abgelehnte Termine (durch Service/Support) Termine und gelöschte Termine (durch Buchende/Prüfende): „Rejcected and cancelled“
-    • Für vergangene Termine: „History“
+![Screenshot: Reiter „Buchungen verwalten“ mit Anzeige der Anzahl in Bearbeitung befindlicher Termine (gelb) und neuer Termine (grau)](#)
+
+Im Reiter „Buchungen verwalten“ werden aktuelle, zukünftige und vergangene Termine verwaltet. Um dem Service-Team und Supportpersonen Handlungsbedarf für Termine zu signalisieren, zeigt der Reiter „Buchungen verwalten“ bereits in der Übersicht die Anzahl in Bearbeitung befindlicher Termine numerisch in gelb und die Anzahl neuer Termine numerisch in grau an.
+
+Mit Auswahl des Reiters „Buchungen verwalten“ öffnet sich der Verwaltungsbereich für Prüfungsbuchungen für Supportpersonen und das Service-Team.  Es stehen fünf Reiter zur Auswahl, je nach Buchungsstatus bzw. Aktualität:
+* Für alle Anfragen: „**Alle Anfragen**“
+* Für offene Anfrage: „**Offene Anfragen**“
+* Für bestätigte Termine: „**Bestätigte Buchungen**“
+* Für abgelehnte Termine (durch Service/Support) Termine und gelöschte Termine (durch Buchende/Prüfende): „**Abgelehnt oder storniert**“
+* Für vergangene Termine: „**Historie**“
+
+![Screenshot: Reiter-Auswahl inkl. Filterbereich](#)
+
+Die Reiter „Offene Anfragen“ und „Bestätigte Buchungen“ können identisch gefiltert werden: Termine können nach Datum, Buchungsstatus, Fakultät, Semester und Beteiligung gefiltert werden. In der Standard-Filtereinstellung sind die Filter gesetzt auf:
+* Buchungsstatus: Kein Status ausgewählt
+* Fakultät: Alle Fakultäten
+* Semester: Kein Semester
+* Zuweisung: Alle
+
+Die Reiter „**Alle Anfragen**“, „**Abgelehnt oder storniert**“ und „**Historie**“ haben zusätzlich Filtermöglichkeiten für den genauen Buchungsstatus. 
+
+![Screenshot: Filterbereich inkl. Buchungs-Status-Filter](#)
+
+Filteranpassungen können über „Filter anwenden“ gespeichert werden. Angepasste Filtereinstellungen werden sessionübergreifend, d.h. dauerhaft gespeichert. Die Standard-Filtereinstellungen können mit dem Button „Filter zurücksetzen“ jederzeit wiederhergestellt werden.
+
+Termine in den Reitern „Offene Anfragen“, „Bestätigte Buchungen“ und „Abgelehnt oder storniert“ können mit „Suche“ nach ihrem Titel, dem Raum, der verantwortlichen Person durchsucht werden. 
+
+Die durch gesuchte bzw. gefilterte Termine werden numerisch dargestellt und tabellarisch aufgelistet.
+
+![Screenshot "Alle Buchungsanfragen": Numerische Anzeige gefundener Termine, Suchfeld und tabellarische Terminübersicht](#)
+
+Die tabellarische Auflistung besteht aus den Spalten:
+* ID (auf- und absteigend sortierbar)
+* Datum und Uhrzeit (auf- und absteigend sortierbar)
+* Titel (alphabetisch auf-und absteigend sortierbar) kann über Link in den Termin geändert werden. Es kann jeder Status ausgewählt werden.
+* Raum (alphabetisch auf- und absteigend sortierbar)
+* Verantwortliche Person (alphabetisch auf-und absteigend sortierbar)
+* Meine Rolle
+* Buchungsstatus (nach Dringlichkeit/Handlungsbedarf im jeweiligen Reiter sortiert, inkl. Workflow-Historie) kann über Pfeil zum nächsten Prozessschritt geändert werden. Bei "Bestätigt" kann daher nur noch gecancelt werden.
+* Reaktivieren (nur im Reiter "Abgelehnt oder storniert")
 
 
-[Screenshot: Reiter-Auswahl inkl. Filterbereich]
-
-
-
+## Export
+Für eine externe Kalenderintegration der Termine  lässt sich über den Button „Export events“ eine .ics-Datei erzeugen. 
+[Screenshot: Export-Events Fenster]
+Das Event-Export Fenster zeigt alle aktuellen, zukünftigen und vergangenen Termine, die nicht rejceted (durch Buchende, Prüfende) oder canceled sind (durch Service-Team oder Support). Die Termine können über „Search“ durchsucht werden nach
+    • Titel
+    • Raum
+    • Institut
+    • Status 
+Die Termine können außerdem nach einem definierten Zeitraum gefiltert werden. Die Filter werden hier nicht sessionübergreifend gespeichert. In der Standardeinstellung ist das aktuelle Jahr eingestellt. Über „Reset range“ kann die Standardeinstellung jederzeit wiederhergestellt werden.
+Mit dem Button „Export“ wird die .ics-Datei erzeugt und automatisch heruntergeladen. Die .ics-Datei bildet den aktuellen Terminstatus zum Zeitpunkt des Exports ab. Eine automatische Synchrionisierung bei Änderung, Löschung etc. findet nicht statt.
 
 
 
