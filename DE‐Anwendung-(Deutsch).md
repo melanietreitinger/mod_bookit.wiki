@@ -1,4 +1,6 @@
-![alt](url)Dies ist die Dokumentation aus Sicht der Rollen Service-Team, Buchende & Prüfende, Support vor Ort und Beobachtenden.
+<img width="167" height="54" alt="bookit_logo" src="https://github.com/user-attachments/assets/6a8705b1-2386-4162-b33f-128f5d431cc5" />
+
+Dies ist die Dokumentation aus Sicht der Rollen Service-Team, Buchende & Prüfende, Support vor Ort und Beobachtenden.
 
 # Inhaltsverzeichnis
 * [Einleitung BookIt](#einleitung)
@@ -153,7 +155,7 @@ Da auch vergangene Termine zum Export gezeigt, durchsucht und gefiltert werden k
 Im Reiter „Historie“ werden vergangene Termine verwaltet. Termine können nach ihrem Titel durchsucht werden. Termine können außerdem nach Buchungsstatus, Fakultät, Zeitraum und der Beteiligung gefiltert werden. In der Standard-Filtereinstellung sind die Filter gesetzt auf:
 * Buchungsstatus: Kein Status ausgewählt
 * Fakultät: Alle Fakultäten
-* Zuweisung: Alle![alt](url)
+* Zuweisung: Alle
 
 Filteranpassungen können über „Filter anwenden“ gespeichert werden. Angepasste Filtereinstellungen werden sessionübergreifend, d.h. dauerhaft gespeichert. Die Standard-Filtereinstellungen können mit dem Button „Filter zurücksetzen“ jederzeit wiederhergestellt werden.
 Analog zum Reiter „Meine Termine“ werden gesuchte bzw. gefilterte Termine numerisch dargestellt und tabellarisch aufgelistet.
@@ -290,6 +292,3 @@ Solange einem Termin der Status „Neu“ zugeordnet ist, können Buchende und P
 Die Rollen Buchende, Prüfende, Support und Service Team können in der Kalenderansicht über den Button „Ereignisse exportieren“ eine Filtermaske aufrufen, um eine Exportdatei aus einer Auswahl an Events zu erzeugen. Diese kann als ical-Datei in eigene Kalender importiert werden.
 
 ![Screenshot](#)
-
-screenshots per drag und drop
-
