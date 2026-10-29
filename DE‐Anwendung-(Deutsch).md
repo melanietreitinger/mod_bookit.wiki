@@ -65,7 +65,7 @@ Nähere Details zu den verschiedenen Einstellungen werden in der Dokumentation f
 
 <a name="kurseinschreibung_rollenzuweisung"></a>
 # Kurseinschreibung und Rollenzuweisung
-Da die Prüfungsbuchungsverwaltung an Hochschulen in der Regel eine größere Anzahl beteiligter Personen umfasst, wird eine manuelle Einschreibung und die zugehörige Rollenzuweisung nur in Einzelfällen praktikabel umsetzbar sein. Daher ist es sinnvoll zu konfigurieren, dass sich die am Buchungsprozess beteiligten Personen selbst in den Kurs mit dem BookIt-Modul einschreiben können. Einschreibemethoden konfigurieren kann standardmäßig nur die Rolle „Trainer/in (editingteacher)“. Mindestens eine Person im Kurs benötigt dafür also die Rolle „Trainer/in (editingtecher)“!
+Da die Prüfungsbuchungsverwaltung an Hochschulen in der Regel eine größere Anzahl beteiligter Personen umfasst, wird eine manuelle Einschreibung und die zugehörige Rollenzuweisung nur in Einzelfällen praktikabel umsetzbar sein. Daher ist es sinnvoll zu konfigurieren, dass sich die am Buchungsprozess beteiligten Personen selbst in den Kurs mit dem BookIt-Modul einschreiben können. Einschreibemethoden konfigurieren kann standardmäßig nur die Rolle „Trainer/in (editingteacher)“. Mindestens eine Person im Kurs benötigt dafür also die Rolle „Trainer/in (editingteacher)“!
 
 Wir empfehlen für jede BookIt-Rolle eine Selbsteinschreibung mit Rollenzuweisung, die jeweils auf einem unterschiedlichen Einschreibeschlüssel (Enrolment key) basiert. Je nach dem, welche Rolle benötigt wird, muss der entsprechende Einschreibeschlüssel im richtigen Eingabefeld der zugehörigen Selbsteinschreibungsmethode eingegeben werden (siehe Screenshot).
 
