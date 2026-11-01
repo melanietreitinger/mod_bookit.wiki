@@ -96,7 +96,13 @@ Dokumentieren Sie die Einschreibeoptionen übersichtlich und teilen Sie diese de
 * Filter
 * Request Booking
 
-[Öffentlicher Link](#)
+So könnte eine Wochenansicht des Kalenders aus Sicht der Rolle "Service-Team" aussehen.
+
+Es gibt zwei "Räume": Das Prüfungszentrum und Fernprüfungen.
+
+Die Ansicht kann gefiltert werden nach Räumen, Einrichtungen, Buchungsstatus und natürlich dem Zeitraum.
+
+<img width="100%" height="100%" alt="DE-Service-Team Ansicht Kalender Filter" src="https://github.com/user-attachments/assets/1b4acdc9-e905-4b4a-939c-74aaa0045c3c" />
 
 
 <a name="my_events"></a>
@@ -301,7 +307,7 @@ Solange einem Termin der Status „Neu“ zugeordnet ist, können Buchende und P
 
 
 <a name="termine_exportieren"></a>
-## Termine exportieren
+## Termine exportieren (siehe oben??)
 Die Rollen Buchende, Prüfende, Support und Service Team können in der Kalenderansicht über den Button „Ereignisse exportieren“ eine Filtermaske aufrufen, um eine Exportdatei aus einer Auswahl an Events zu erzeugen. Diese kann als ical-Datei in eigene Kalender importiert werden.
 
 ![Screenshot](#)
