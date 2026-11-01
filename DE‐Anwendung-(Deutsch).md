@@ -22,16 +22,23 @@ Dies ist die Dokumentation aus Sicht der Rollen Service-Team, Buchende & Prüfen
 
 <a name="einleitung"></a>
 # Einleitung BookIt
-* Kurzbeschreibung
-* Zielsetzung BookIt
-* Zielgruppen
 
+## Hintergrund und Ziel von BookIt
+Das Lermanagementsystem Moodle wird an vielen Hochschulen auch als Prüfungssystem für digitale Prüfungen eingesetzt. Prüfungskurse können für Prüfungen in Präsenz mit Aufsicht in PC-Poolräumen aber auch als digitale Fernprüfungen genutzt werden. Für dieses Setting sollen die Arbeitsabläufe für die Organisation von digitalen Prüfungen unmittelbar in Moodle effizient gestaltet werden. 
 
+Auf dem Hochschultreffen 2024 in Leipzig wurde beschlossen, ein Moodle-Plugin für die Buchung und Vorbereitung von digitalen Prüfungen neu aufzubauen. Die in Leipzig gegründete BookIt-Unterstützungsgruppe besteht aus Mitgliedern einer Reihe verschiedener Hochschulen und bündelt die Anforderungen, strukturiert und dokumentiert sie und kümmert sich auch um die Umsetzung der konkreten Entwicklungsarbeit.
+
+Da die Voraussetzungen für digitale Prüfungen und die damit verbundenen Prozesse an Hochschulen im Detail unterschiedlich sind, ist die lokale Anpassbarkeit und die Konfigurierbarkeit in vielen Details des Plugins von großer Bedeutung. Deshalb gibt es eine Aufteilung in Teilmodule. Im Betrieb kann auf nicht benötigte Module zur Reduzierung der Komplexität verzichtet werden. 
+
+Hier geht es um das Haupt-Plugin **Kalender**. Später können weitere Plugin-Teile hinzugeschaltet werden: **Checkliste** und **Ressourcen** (kommen bald), **Kooperationen** (kommt später).
+
+## Zielgruppen
+Die Hauptzielgruppe, die den größten Nutzen von diesem Plugin haben wird, sind die Service-Teams, die sich um die Organisation der Termine für Prüfungen kümmern muss. Prüfende, Buchende (z.B. Prüfungsbüros) und die Personen, die den Support vor bei digitalen Präsenzprüfungen leisten, haben durch dieses Plugin ebenfalls eine eindeutige hilfreiche Übersicht über die Termine, die sie betreffen.
 
 <a name="uebersicht_anwendung"></a>
 # Übersicht zu Anwendung und Rollen
 ## Anwendung
-...
+Grundsätzlich wird das Plugin in der Regel vom Service-Team eingerichtet und die Prüfungstermine werden durch es verwaltet. Die Rolle "Service-Team" hat für das Plugin weitreichende Administrationsrechte. Im Haupt-Plugin **Kalender** geht es um die Zuweisung von Termine zu Räumen und Rollen.
 
 ## Rollen
 Eine ausführliche Beschreibung der Rollen in BookIt finden Sie in der [Rollendokumentation](https://github.com/melanietreitinger/mod_bookit/wiki/DE%E2%80%90Rollen-(Deutsch)).
@@ -75,7 +82,9 @@ Dokumentieren Sie die Einschreibeoptionen übersichtlich und teilen Sie diese de
 > * je eine für die Rollen: "Buchende", "Prüfende" und "Beobachtende",
 > * jeweils mit verschiedenen Einschreibeschlüsseln.
 
-![Screenshot: Selbsteinschreibung mit Rollenzuweisung und unterschiedlichen Einschreibeschlüsseln](#)
+<img width="100%" height="100%" alt="DE-Selbsteinschreibung mit Rollenzuweisung und unterschiedlichen Einschreibeschlüsseln" src="https://github.com/user-attachments/assets/07132a0b-8ece-4daf-a442-a5f1de05a119" />
+
+(siehe auch Rollendokumentation)
 
 
 
@@ -101,7 +110,9 @@ Der jeweilige Reiter umfasst alle Termine, an denen der Nutzende im Rahmen des P
 
 <a name="request_workspace"></a>
 ## "Anfragen-Arbeitsbereich" für Support vor Ort und Service Team
-![Screenshot: Reiter „Kalender“ und „Meine Termine“](#)
+
+<img width="1287" height="871" alt="DE-Service-Team Ansicht Kalender Filter" src="https://github.com/user-attachments/assets/1b4acdc9-e905-4b4a-939c-74aaa0045c3c" />
+
 
 Mit Auswahl des Reiters „Meine Termine“ öffnet sich der Event-Verwaltungsbereich für Buchungspersonen und Prüfungsverantwortliche. Es stehen zwei Reiter zur Auswahl:
 * Für aktuelle und zukünftige Termine: „Meine Termine“
@@ -135,7 +146,9 @@ Die tabellarische Auflistung besteht aus den Spalten:
 ### Export
 Für eine externe Kalenderintegration der Termine lässt sich über den Button „Export events“ eine .ics-Datei erzeugen. 
 
-![Screenshot: Export-Events Fenster](#)
+<img width="962" height="834" alt="DE-Service-Team Export Termine" src="https://github.com/user-attachments/assets/742bad52-502d-473f-b649-025be6a63349" />
+
+***
 
 Das Event-Export Fenster zeigt alle eigenen aktuellen, zukünftigen und vergangenen Termine. Diese können über „Suche“ durchsucht werden nach
 * Titel
