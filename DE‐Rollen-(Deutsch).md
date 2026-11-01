@@ -15,15 +15,20 @@ Alternativ können die für BookIt benötigten Berechtigungen auch zu anderen (S
 # Installation der BookIt-Rollen
 Die Rollen werden bei der Installation nicht automatisch angelegt. Sie können aber im Administrationsbereich unter „BookIt / Allgemein / Rollen-Presets“ installiert werden.
 
-![Screenshot](#)
+<img width="80%" height="80%" alt="DE-Rolleninstallation" src="https://github.com/user-attachments/assets/d2fe3313-af49-4451-9d98-53a5ca0c63eb" />
+
+***
 
 Nach der Installation befinden sich die Rollen in der Rollenübersicht von Moodle.
 
-![Screenshot](#)
+<img width="80%" height="80%" alt="DE-Installierte Rollen" src="https://github.com/user-attachments/assets/c03d69a8-19c4-4cf3-ad7d-1421fd237d03" />
+
+***
 
 Die Rollen können nun in den Moodle-Kurs mit der Aktivität „BookIt“ einzelnen Personen zugewiesen werden.
 
-![Screenshot](#)
+<img width="80%" height="80%" alt="DE-Rollen im Kurs" src="https://github.com/user-attachments/assets/55773b6d-3126-45c0-afea-cfd293b12808" />
+
 
 # Standard-Rechtekonfiguration der BookIt-Rollen
 [Übersicht über die Rechte und die Zuweisung dieser zu den Rollen](https://github.com/melanietreitinger/mod_bookit/wiki/Roles-and-capabilities)
@@ -52,6 +57,17 @@ Dokumentieren Sie die Einschreibeoptionen übersichtlich und teilen Sie diese de
 > ### :bulb: Empfehlung: Erstellen Sie drei separate Selbsteinschreibemethoden - 
 * je eine für die Rollen: "Buchende", "Prüfende" und "Beobachtende" und
 * je mit verschiedenen Einschreibeschlüsseln.
+
+Beispiel: Mögliche Organisation der Selbsteinschreibungsoptionen im Buchungskurs
+
+<img width="80%" height="80%" alt="DE-Übersicht Einschreibemethoden aus Sicht eines Trainers" src="https://github.com/user-attachments/assets/0d71dc12-69b5-4f55-b1b6-52b36fb1ef7e" />
+
+***
+
+Die Ansicht aus Perspektive der Nutzenden
+
+<img width="80%" height="80%" alt="DE-Einschreibung als Rolle" src="https://github.com/user-attachments/assets/757c73c8-09e6-459d-b9d9-592297ad021b" />
+
 
 # Detaillierte Beschreibung der Rollen
 ## Service-Team
