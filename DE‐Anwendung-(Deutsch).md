@@ -246,6 +246,8 @@ Mit dem Button „Export“ wird die .ics-Datei erzeugt und automatisch herunter
 <a name="termine_verwalten"></a>
 # Prüfungstermine verwalten
  [Grafik Workflow in Bearbeitung](https://app.diagrams.net/#Hmelanietreitinger%2Fbuchungstool%2Fmain%2FWorkflow_Pr%C3%BCfungsbuchung.drawio%23%7B%22pageId%22%3A%22rsHJdifuD9iGr9NYwkEZ%22%7D)
+<img width="1150" height="1512" alt="Workflow_Prüfungsbuchung" src="https://github.com/user-attachments/assets/70e335ce-fd93-4b4a-8a77-6f2c4b2fe895" />
+
 
 
 <a name="termine_suchen"></a>
