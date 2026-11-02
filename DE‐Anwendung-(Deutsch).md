@@ -266,8 +266,7 @@ Je nach Rolle werden Termine unterschiedlich dargestellt:
 | Support vor Ort | Sieht Termine ausgegraut | Sieht Termine ausgegraut, eigene Termine mit Details | Sieht Termine vollfarbig mit Details |
 | Service-Team | Sieht Termine ausgegraut mit Details | Sieht Termine ausgegraut mit Details | Sieht Termine vollfarbig  mit Details |
 
-<img width="1779" height="867" alt="Kalendarview_month_Bob Booker" src="https://github.com/user-attachments/assets/5bbfa3a7-c155-40e2-8d02-5e67efc3e1e8" />
-Ansicht Buchende
+
 
 
 <a name="termine_buchen"></a>
