@@ -311,4 +311,4 @@ Solange einem Termin der Status „Neu“ zugeordnet ist, können Buchende und P
 ## Termine exportieren (siehe oben??)
 Die Rollen Buchende, Prüfende, Support und Service Team können in der Kalenderansicht über den Button „Ereignisse exportieren“ eine Filtermaske aufrufen, um eine Exportdatei aus einer Auswahl an Events zu erzeugen. Diese kann als ical-Datei in eigene Kalender importiert werden.
 
-![Screenshot](#)
+Siehe "[Export](https://github.com/melanietreitinger/mod_bookit/wiki/DE%E2%80%90Anwendung-(Deutsch)#export)"
