@@ -284,7 +284,8 @@ Zusätzlich zur Termindauer wird (wenn konfiguriert) Zusatzzeit als technische R
 
 Nach dem Absenden des Buchungsformulars wird die Buchungsperson per Email über den Eingang der neuen Buchungsanfrage benachrichtigt.
 
-![Screenshot Buchungsformular](#)
+<img width="761" height="991" alt="Buchungsformular_Bob Booker" src="https://github.com/user-attachments/assets/5a950c10-c5fa-49c4-a87e-62f9a1f3b4a9" />
+
 
 _Prüfungsverantwortliche_
 Die Person, die im Termin als Prüfungsverantwortliche/r hinterlegt wird, erhält automatisch die Rolle "Prüfende" und wird per E-Mail über die neue Buchungsanfrage benachrichtigt.
