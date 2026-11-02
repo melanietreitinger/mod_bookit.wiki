@@ -245,7 +245,7 @@ Mit dem Button „Export“ wird die .ics-Datei erzeugt und automatisch herunter
 
 <a name="termine_verwalten"></a>
 # Prüfungstermine verwalten
- [Grafik Workflow in Bearbeitung](https://app.diagrams.net/#Hmelanietreitinger%2Fbuchungstool%2Fmain%2FWorkflow_Pr%C3%BCfungsbuchung.drawio%23%7B%22pageId%22%3A%22rsHJdifuD9iGr9NYwkEZ%22%7D)
+ Grafik Workflow
 <img width="1150" height="1512" alt="Workflow_Prüfungsbuchung" src="https://github.com/user-attachments/assets/70e335ce-fd93-4b4a-8a77-6f2c4b2fe895" />
 
 
@@ -266,8 +266,8 @@ Je nach Rolle werden Termine unterschiedlich dargestellt:
 | Support vor Ort | Sieht Termine ausgegraut | Sieht Termine ausgegraut, eigene Termine mit Details | Sieht Termine vollfarbig mit Details |
 | Service-Team | Sieht Termine ausgegraut mit Details | Sieht Termine ausgegraut mit Details | Sieht Termine vollfarbig  mit Details |
 
-![Screenshot](#)
-
+<img width="1779" height="867" alt="Kalendarview_month_Bob Booker" src="https://github.com/user-attachments/assets/5bbfa3a7-c155-40e2-8d02-5e67efc3e1e8" />
+Ansicht Buchende
 
 
 <a name="termine_buchen"></a>
