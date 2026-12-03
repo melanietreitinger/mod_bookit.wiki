@@ -113,7 +113,7 @@ Der jeweilige Reiter umfasst alle Termine, an denen der Nutzende im Rahmen des P
 <a name="request_workspace"></a>
 ## "Anfragen-Arbeitsbereich" für Support vor Ort und Service Team
 
-<img width="1287" height="871" alt="DE-Service-Team Ansicht Kalender Filter" src="https://github.com/user-attachments/assets/1b4acdc9-e905-4b4a-939c-74aaa0045c3c" />
+(Bild)
 
 <a name="my_events"></a>
 ## "Meine Termine" für Buchungsperson und Prüfungsverantwortliche
