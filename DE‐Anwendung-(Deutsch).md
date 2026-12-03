@@ -118,8 +118,6 @@ Mit Auswahl des Reiters „Meine Ereignisse“ öffnet sich der Event-Verwaltung
 
 <img width="100%" height="100%" alt="DE_Buchender_Ansicht_MeineEreignisse" src="https://github.com/user-attachments/assets/85a65ba5-b119-488c-9c02-d4fbd15a8cc1" />
 
-![Screenshot: Reiter „Meine Ereignisse“ und „Historie“ inkl. Such- und Filterbereich](#)
-
 ### Meine Ereignisse
 Im Reiter „Meine Ereignisse“ werden aktuelle und zukünftige Termine verwaltet. Termine können mit „Suche“ nach ihrem Titel durchsucht werden. 
 
