@@ -103,10 +103,6 @@ Es gibt zwei "Räume": Das Prüfungszentrum und Fernprüfungen.
 Die Ansicht kann gefiltert werden nach Räumen, Einrichtungen, Buchungsstatus und natürlich dem Zeitraum.
 
 <img width="100%" height="100%" alt="DE-Service-Team Ansicht Kalender Filter" src="https://github.com/user-attachments/assets/1b4acdc9-e905-4b4a-939c-74aaa0045c3c" />
-
-
-<a name="my_events"></a>
-## "Meine Termine" für Buchungsperson und Prüfungsverantwortliche
 Neben dem Hauptreiter „Kalender“ steht ein weiterer Hauptreiter zur Verwaltung eigener Termine zur Verfügung. Die Bezeichnung dieses Hauptreiters ist abhängig von der jeweiligen Nutzendenrolle:
 * Buchende und Prüfungsverantwortliche sehen den Reiter „Meine Termine“
 * Support vor Ort und Service-Team sehen den Reiter „Anfragen-Arbeitsbereich“
@@ -119,6 +115,8 @@ Der jeweilige Reiter umfasst alle Termine, an denen der Nutzende im Rahmen des P
 
 <img width="1287" height="871" alt="DE-Service-Team Ansicht Kalender Filter" src="https://github.com/user-attachments/assets/1b4acdc9-e905-4b4a-939c-74aaa0045c3c" />
 
+<a name="my_events"></a>
+## "Meine Termine" für Buchungsperson und Prüfungsverantwortliche
 
 Mit Auswahl des Reiters „Meine Termine“ öffnet sich der Event-Verwaltungsbereich für Buchungspersonen und Prüfungsverantwortliche. Es stehen zwei Reiter zur Auswahl:
 * Für aktuelle und zukünftige Termine: „Meine Termine“
