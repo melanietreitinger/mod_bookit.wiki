@@ -116,7 +116,7 @@ Mit Auswahl des Reiters „Meine Ereignisse“ öffnet sich der Event-Verwaltung
 * Für aktuelle und zukünftige Termine: „Meine Termine“
 * Für vergangene Termine: „Historie“
 
-<img width="1663" height="555" alt="DE_Buchender_Ansicht_MeineEreignisse" src="https://github.com/user-attachments/assets/85a65ba5-b119-488c-9c02-d4fbd15a8cc1" />
+<img width="100%" height="100%" alt="DE_Buchender_Ansicht_MeineEreignisse" src="https://github.com/user-attachments/assets/85a65ba5-b119-488c-9c02-d4fbd15a8cc1" />
 
 ![Screenshot: Reiter „Meine Ereignisse“ und „Historie“ inkl. Such- und Filterbereich](#)
 
