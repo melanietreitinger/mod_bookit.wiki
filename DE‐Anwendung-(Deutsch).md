@@ -9,7 +9,7 @@ Dies ist die Dokumentation aus Sicht der Rollen Service-Team, Buchende & Prüfen
 * [Kurseinschreibung und Rollenzuweisung](#kurseinschreibung_rollenzuweisung)
 * [Übersichten des Kalenders](#uebersicht_kalender)
   * [Kalenderansichten](#kalenderansichten)
-  * ["Meine Ereignisse" für Buchungsperson und Prüfungsverantwortliche](#my_events)
+  * ["Meine Ereignisse" für Buchungspersonen und Prüfungsverantwortliche](#my_events)
   * ["Anfragen-Arbeitsbereich" für Support vor Ort und Service Team](#request_workspace)
 * [Prüfungstermine verwalten](#termine_verwalten)
   * [Termine sehen und freie Termine suchen](#termine_sehen_und_freie_termine_suchen)
@@ -110,7 +110,7 @@ Neben dem Hauptreiter „Kalender“ steht ein weiterer Hauptreiter zur Verwaltu
 Der jeweilige Reiter umfasst alle Termine, an denen der Nutzende im Rahmen des Prüfungsprozesses selbst beteiligt ist.
 
 <a name="my_events"></a>
-## "Meine Ereignisse" für Buchungsperson und Prüfungsverantwortliche
+## "Meine Ereignisse" für Buchungspersonen und Prüfungsverantwortliche
 
 Mit Auswahl des Reiters „Meine Ereignisse“ öffnet sich der Event-Verwaltungsbereich für Buchungspersonen und Prüfungsverantwortliche. Es stehen zwei Reiter zur Auswahl:
 * Für aktuelle und zukünftige Termine: „Meine Termine“
