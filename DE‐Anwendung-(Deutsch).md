@@ -197,15 +197,14 @@ Die Reiter „Offene Anfragen“ und „Bestätigte Buchungen“ können identis
 
 Die Reiter „**Alle Anfragen**“, „**Abgelehnt oder storniert**“ und „**Historie**“ haben zusätzlich Filtermöglichkeiten für den genauen Buchungsstatus. 
 
-![Screenshot: Filterbereich inkl. Buchungs-Status-Filter](#)
-
 Filteranpassungen können über „Filter anwenden“ gespeichert werden. Angepasste Filtereinstellungen werden sessionübergreifend, d.h. dauerhaft gespeichert. Die Standard-Filtereinstellungen können mit dem Button „Filter zurücksetzen“ jederzeit wiederhergestellt werden.
 
 Termine in den Reitern „Offene Anfragen“, „Bestätigte Buchungen“ und „Abgelehnt oder storniert“ können mit „Suche“ nach ihrem Titel, dem Raum, der verantwortlichen Person durchsucht werden. 
 
 Die durch gesuchte bzw. gefilterte Termine werden numerisch dargestellt und tabellarisch aufgelistet.
 
-![Screenshot "Alle Buchungsanfragen": Numerische Anzeige gefundener Termine, Suchfeld und tabellarische Terminübersicht](#)
+<img width="100%" height="100%" alt="DE_ServiceTeam_Ansicht_Anfragenbereich_Tabelle" src="https://github.com/user-attachments/assets/906d99b2-deb2-4e34-9ad3-901167c1aacf" />
+
 
 Die tabellarische Auflistung besteht aus den Spalten:
 * ID (auf- und absteigend sortierbar)
