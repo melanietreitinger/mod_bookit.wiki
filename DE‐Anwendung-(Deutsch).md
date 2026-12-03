@@ -9,7 +9,7 @@ Dies ist die Dokumentation aus Sicht der Rollen Service-Team, Buchende & Prüfen
 * [Kurseinschreibung und Rollenzuweisung](#kurseinschreibung_rollenzuweisung)
 * [Übersichten des Kalenders](#uebersicht_kalender)
   * [Kalenderansichten](#kalenderansichten)
-  * ["Meine Termine" für Buchungsperson und Prüfungsverantwortliche](#my_events)
+  * ["Meine Ereignisse" für Buchungsperson und Prüfungsverantwortliche](#my_events)
   * ["Anfragen-Arbeitsbereich" für Support vor Ort und Service Team](#request_workspace)
 * [Prüfungstermine verwalten](#termine_verwalten)
   * [Termine sehen und freie Termine suchen](#termine_sehen_und_freie_termine_suchen)
@@ -104,22 +104,22 @@ Die Ansicht kann gefiltert werden nach Räumen, Einrichtungen, Buchungsstatus un
 
 <img width="100%" height="100%" alt="DE-Service-Team Ansicht Kalender Filter" src="https://github.com/user-attachments/assets/1b4acdc9-e905-4b4a-939c-74aaa0045c3c" />
 Neben dem Hauptreiter „Kalender“ steht ein weiterer Hauptreiter zur Verwaltung eigener Termine zur Verfügung. Die Bezeichnung dieses Hauptreiters ist abhängig von der jeweiligen Nutzendenrolle:
-* Buchende und Prüfungsverantwortliche sehen den Reiter „Meine Termine“
+* Buchende und Prüfungsverantwortliche sehen den Reiter „Meine Ereignisse“
 * Support vor Ort und Service-Team sehen den Reiter „Anfragen-Arbeitsbereich“
 
 Der jeweilige Reiter umfasst alle Termine, an denen der Nutzende im Rahmen des Prüfungsprozesses selbst beteiligt ist.
 
 <a name="my_events"></a>
-## "Meine Termine" für Buchungsperson und Prüfungsverantwortliche
+## "Meine Ereignsse" für Buchungsperson und Prüfungsverantwortliche
 
 Mit Auswahl des Reiters „Meine Termine“ öffnet sich der Event-Verwaltungsbereich für Buchungspersonen und Prüfungsverantwortliche. Es stehen zwei Reiter zur Auswahl:
 * Für aktuelle und zukünftige Termine: „Meine Termine“
 * Für vergangene Termine: „Historie“
 
-![Screenshot: Reiter „Meine Termine“ und „Historie“ inkl. Such- und Filterbereich](#)
+![Screenshot: Reiter „Meine Ereignisse“ und „Historie“ inkl. Such- und Filterbereich](#)
 
-### Meine Termine
-Im Reiter „Meine Termine“ werden aktuelle und zukünftige Termine verwaltet. Termine können mit „Suche“ nach ihrem Titel durchsucht werden. 
+### Meine Ereignisse
+Im Reiter „Meine Ereignisse“ werden aktuelle und zukünftige Termine verwaltet. Termine können mit „Suche“ nach ihrem Titel durchsucht werden. 
 
 Termine können außerdem nach Buchungsstatus, Fakultät, Zeitraum und der Beteiligung gefiltert werden. In der Standard-Filtereinstellung sind die Filter gesetzt auf:
 * Buchungsstatus: Neu, In Bearbeitung, Angenommen
@@ -130,7 +130,7 @@ Termine können außerdem nach Buchungsstatus, Fakultät, Zeitraum und der Betei
 Filteranpassungen können über „Filter anwenden“ gespeichert werden. Angepasste Filtereinstellungen werden sessionübergreifend, d.h. dauerhaft gespeichert. Die Standard-Filtereinstellungen können mit dem Button „Filter zurücksetzen“ jederzeit wiederhergestellt werden.
 Die durch gesuchte bzw. gefilterte Termine werden numerisch dargestellt und tabellarisch aufgelistet.
 
-![Screenshot: Meine Termine: Numerische Anzeige gefundener Termine und tabellarische Terminübersicht](#)
+![Screenshot: Meine Ereignisse: Numerische Anzeige gefundener Termine und tabellarische Terminübersicht](#)
 
 Die tabellarische Auflistung besteht aus den Spalten:
 * Datum und Uhrzeit (auf- und absteigend sortierbar)
@@ -169,7 +169,7 @@ Im Reiter „Historie“ werden vergangene Termine verwaltet. Termine können na
 * Zuweisung: Alle
 
 Filteranpassungen können über „Filter anwenden“ gespeichert werden. Angepasste Filtereinstellungen werden sessionübergreifend, d.h. dauerhaft gespeichert. Die Standard-Filtereinstellungen können mit dem Button „Filter zurücksetzen“ jederzeit wiederhergestellt werden.
-Analog zum Reiter „Meine Termine“ werden gesuchte bzw. gefilterte Termine numerisch dargestellt und tabellarisch aufgelistet.
+Analog zum Reiter „Meine Ereignisse“ werden gesuchte bzw. gefilterte Termine numerisch dargestellt und tabellarisch aufgelistet.
 
 
 
