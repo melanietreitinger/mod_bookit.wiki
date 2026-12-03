@@ -176,7 +176,7 @@ Analog zum Reiter „Meine Ereignisse“ werden gesuchte bzw. gefilterte Termine
 <a name="request_workspace"></a>
 ## "Anfragen-Arbeitsbereich" für Support vor Ort und Service Team
 
-<img width="100%" height="100%" alt="DE_ServiceTeam_Ansicht_Anfragenbereich" src="https://github.com/user-attachments/assets/b6b0f762-12a2-41e4-afe1-9867154fc00a" />
+<img width="50%" height="50%" alt="DE_ServiceTeam_Ansicht_Anfragenbereich" src="https://github.com/user-attachments/assets/b6b0f762-12a2-41e4-afe1-9867154fc00a" />
 
 Im Reiter „Buchungen verwalten“ werden aktuelle, zukünftige und vergangene Termine verwaltet. Um dem Service-Team und Supportpersonen Handlungsbedarf für Termine zu signalisieren, zeigt der Reiter „Buchungen verwalten“ bereits in der Übersicht die Anzahl in Bearbeitung befindlicher Termine numerisch in gelb und die Anzahl neuer Termine numerisch in grau an.
 
