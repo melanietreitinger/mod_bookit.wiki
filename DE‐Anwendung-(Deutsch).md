@@ -110,9 +110,9 @@ Neben dem Hauptreiter „Kalender“ steht ein weiterer Hauptreiter zur Verwaltu
 Der jeweilige Reiter umfasst alle Termine, an denen der Nutzende im Rahmen des Prüfungsprozesses selbst beteiligt ist.
 
 <a name="my_events"></a>
-## "Meine Ereignsse" für Buchungsperson und Prüfungsverantwortliche
+## "Meine Ereignisse" für Buchungsperson und Prüfungsverantwortliche
 
-Mit Auswahl des Reiters „Meine Termine“ öffnet sich der Event-Verwaltungsbereich für Buchungspersonen und Prüfungsverantwortliche. Es stehen zwei Reiter zur Auswahl:
+Mit Auswahl des Reiters „Meine Ereignisse“ öffnet sich der Event-Verwaltungsbereich für Buchungspersonen und Prüfungsverantwortliche. Es stehen zwei Reiter zur Auswahl:
 * Für aktuelle und zukünftige Termine: „Meine Termine“
 * Für vergangene Termine: „Historie“
 
