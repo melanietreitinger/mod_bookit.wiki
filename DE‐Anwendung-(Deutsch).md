@@ -10,7 +10,7 @@ Dies ist die Dokumentation aus Sicht der Rollen Service-Team, Buchende & Prüfen
 * [Übersichten des Kalenders](#uebersicht_kalender)
   * [Kalenderansichten](#kalenderansichten)
   * ["Meine Termine" für Buchungsperson und Prüfungsverantwortliche](#my_events)
-  * ["Buchungen verwalten" für Support und Service Team](#request_workspace)
+  * ["Anfragen-Arbeitsbereich" für Support vor Ort und Service Team](#request_workspace)
 * [Prüfungstermine verwalten](#termine_verwalten)
   * [Termine sehen und freie Termine suchen](#termine_sehen_und_freie_termine_suchen)
   * [Termine buchen](#termine_buchen)
