@@ -109,12 +109,6 @@ Neben dem Hauptreiter „Kalender“ steht ein weiterer Hauptreiter zur Verwaltu
 
 Der jeweilige Reiter umfasst alle Termine, an denen der Nutzende im Rahmen des Prüfungsprozesses selbst beteiligt ist.
 
-
-<a name="request_workspace"></a>
-## "Anfragen-Arbeitsbereich" für Support vor Ort und Service Team
-
-(Bild)
-
 <a name="my_events"></a>
 ## "Meine Termine" für Buchungsperson und Prüfungsverantwortliche
 
@@ -180,7 +174,7 @@ Analog zum Reiter „Meine Termine“ werden gesuchte bzw. gefilterte Termine nu
 
 
 <a name="request_workspace"></a>
-## "Buchungen verwalten" für Support und Service Team
+## "Anfragen-Arbeitsbereich" für Support vor Ort und Service Team
 
 ![Screenshot: Reiter „Buchungen verwalten“ mit Anzeige der Anzahl in Bearbeitung befindlicher Termine (gelb) und neuer Termine (grau)](#)
 
