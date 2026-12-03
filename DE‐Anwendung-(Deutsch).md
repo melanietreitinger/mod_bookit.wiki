@@ -116,7 +116,7 @@ Mit Auswahl des Reiters „Meine Ereignisse“ öffnet sich der Event-Verwaltung
 * Für aktuelle und zukünftige Termine: „Meine Ereignisse“
 * Für vergangene Termine: „Historie“
 
-<img width="100%" height="100%" alt="DE_Buchender_Ansicht_MeineEreignisse" src="https://github.com/user-attachments/assets/85a65ba5-b119-488c-9c02-d4fbd15a8cc1" />
+<img width="100%" height="100%" alt="DE_Buchender_Ansicht_MeineEreignisse" src="https://github.com/user-attachments/assets/1cffd3cb-1067-4763-ac77-f1752ccd8d72" />
 
 ### Meine Ereignisse
 Im Reiter „Meine Ereignisse“ werden aktuelle und zukünftige Termine verwaltet. Termine können mit „Suche“ nach ihrem Titel durchsucht werden. 
@@ -130,8 +130,7 @@ Termine können außerdem nach Buchungsstatus, Fakultät, Zeitraum und der Betei
 Filteranpassungen können über „Filter anwenden“ gespeichert werden. Angepasste Filtereinstellungen werden sessionübergreifend, d.h. dauerhaft gespeichert. Die Standard-Filtereinstellungen können mit dem Button „Filter zurücksetzen“ jederzeit wiederhergestellt werden.
 Die durch gesuchte bzw. gefilterte Termine werden numerisch dargestellt und tabellarisch aufgelistet.
 
-
-<img width="100%" height="100%" alt="DE_Buchender_Ansicht_MeineEreignisse_Tabelle" src="https://github.com/user-attachments/assets/8e2f5a83-42a4-427b-884d-67d825b8bf06" />
+<img width="100%" height="100%" alt="DE_Buchender_Ansicht_MeineEreignisse_Tabelle" src="https://github.com/user-attachments/assets/e0782aa9-566d-450b-a346-743ad79dae17" />
 
 Die tabellarische Auflistung besteht aus den Spalten:
 * Datum und Uhrzeit (auf- und absteigend sortierbar)
