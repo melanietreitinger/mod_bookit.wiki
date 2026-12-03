@@ -176,7 +176,7 @@ Analog zum Reiter „Meine Ereignisse“ werden gesuchte bzw. gefilterte Termine
 <a name="request_workspace"></a>
 ## "Anfragen-Arbeitsbereich" für Support vor Ort und Service Team
 
-![Screenshot: Reiter „Buchungen verwalten“ mit Anzeige der Anzahl in Bearbeitung befindlicher Termine (gelb) und neuer Termine (grau)](#)
+<img width="100%" height="100%" alt="DE_ServiceTeam_Ansicht_Anfragenbereich" src="https://github.com/user-attachments/assets/b6b0f762-12a2-41e4-afe1-9867154fc00a" />
 
 Im Reiter „Buchungen verwalten“ werden aktuelle, zukünftige und vergangene Termine verwaltet. Um dem Service-Team und Supportpersonen Handlungsbedarf für Termine zu signalisieren, zeigt der Reiter „Buchungen verwalten“ bereits in der Übersicht die Anzahl in Bearbeitung befindlicher Termine numerisch in gelb und die Anzahl neuer Termine numerisch in grau an.
 
@@ -187,7 +187,7 @@ Mit Auswahl des Reiters „Buchungen verwalten“ öffnet sich der Verwaltungsbe
 * Für abgelehnte Termine (durch Service/Support) Termine und gelöschte Termine (durch Buchende/Prüfende): „**Abgelehnt oder storniert**“
 * Für vergangene Termine: „**Historie**“
 
-![Screenshot: Reiter-Auswahl inkl. Filterbereich](#)
+<img width="100%" height="100%" alt="DE_ServiceTeam_Ansicht_Anfragenbereich_Filter" src="https://github.com/user-attachments/assets/97a3c4ee-223d-4950-ae1a-b3f6ae78de0b" />
 
 Die Reiter „Offene Anfragen“ und „Bestätigte Buchungen“ können identisch gefiltert werden: Termine können nach Datum, Buchungsstatus, Fakultät, Semester und Beteiligung gefiltert werden. In der Standard-Filtereinstellung sind die Filter gesetzt auf:
 * Buchungsstatus: Kein Status ausgewählt
