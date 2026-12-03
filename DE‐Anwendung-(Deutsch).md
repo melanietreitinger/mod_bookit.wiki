@@ -130,7 +130,8 @@ Termine können außerdem nach Buchungsstatus, Fakultät, Zeitraum und der Betei
 Filteranpassungen können über „Filter anwenden“ gespeichert werden. Angepasste Filtereinstellungen werden sessionübergreifend, d.h. dauerhaft gespeichert. Die Standard-Filtereinstellungen können mit dem Button „Filter zurücksetzen“ jederzeit wiederhergestellt werden.
 Die durch gesuchte bzw. gefilterte Termine werden numerisch dargestellt und tabellarisch aufgelistet.
 
-![Screenshot: Meine Ereignisse: Numerische Anzeige gefundener Termine und tabellarische Terminübersicht](#)
+
+<img width="100%" height="100%" alt="DE_Buchender_Ansicht_MeineEreignisse_Tabelle" src="https://github.com/user-attachments/assets/8e2f5a83-42a4-427b-884d-67d825b8bf06" />
 
 Die tabellarische Auflistung besteht aus den Spalten:
 * Datum und Uhrzeit (auf- und absteigend sortierbar)
