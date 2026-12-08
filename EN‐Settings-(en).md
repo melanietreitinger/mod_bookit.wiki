@@ -99,8 +99,8 @@ After installation, BookIt already includes **a default room with a default week
 | Color | Color of events in this room in the calendar |
 | Room mode | See the description below |
 | Overlapping events | See the description below |
-| Override global `extratimebefore` setting? | Overrides the global additional time before an event for this room |
-| Override global `extratimeafter` setting? | Overrides the global additional time after an event for this room |
+| Override global `extratimebefore` setting? | Overrides the global additional time before an event for this room. If this option is active, the value can also be edited for each individual event, which takes place in this room. |
+| Override global `extratimeafter` setting? | Overrides the global additional time after an event for this room. If this option is active, the value can also be edited for each individual event, which takes place in this room. |
 | Active | Makes the room available for event selection |
 
 ### Room Modes
