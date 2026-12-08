@@ -100,8 +100,8 @@ Nach der Installation ist in BookIt bereits **ein Standard-Raum mit einem Standa
 | Farbe                                              | Farbe von Terminen in diesem Raum im Kalender                                                    | 
 | Raummodus                                          | Siehe extra Beschreibung                                                                         | 
 | Überschneidung von Terminen                        | Siehe extra Beschreibung                                                                         | 
-| Globale extratimebefore-Einstellung überschreiben? | Überschreibt die globale zusätzliche Zeit vor dem Termin für diesen Raum                         | 
-| Globale extratimeafter-Einstellung überschreiben?  | Überschreibt die globale zusätzliche Zeit nach dem Termin für diesen Raum                        | 
+| Globale extratimebefore-Einstellung überschreiben? | Überschreibt die globale zusätzliche Zeit vor dem Termin für diesen Raum. Wenn diese Option aktiv ist, kann dieser Wert auch für einzelne Prüfungen in diesem Raum angepasst werden.                        | 
+| Globale extratimeafter-Einstellung überschreiben?  | Überschreibt die globale zusätzliche Zeit nach dem Termin für diesen Raum. Wenn diese Option aktiv ist, kann dieser Wert auch für einzelne Prüfungen in diesem Raum angepasst werden.                        | 
 | Aktiv                                              | Macht den Raum für die Terminauswahl verfügbar                                                   | 
 
 
